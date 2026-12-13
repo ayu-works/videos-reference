@@ -32,6 +32,8 @@ Use refs.video's reference films to make exceptionally good videos of many types
 - `serve.py [port]`: no-cache server for the project root. Site: **http://127.0.0.1:8765/videos-reference/**.
 
 ## Site (`videos-reference/`)
+- **Public**: GitHub repo https://github.com/ayu-works/videos-reference (branch main), GitHub Pages at https://ayu-works.github.io/videos-reference/ (root index.html redirects to videos-reference/). Pages rebuilds on every push. `.gitignore` keeps out .env, thumbnail copies, videos/, and other projects' folders (refs-clone, scene, scripts, output, build, node_modules).
+- Thumbnails: `thumb` = the source's own image (pbs.twimg / i.ytimg / mzstatic, as refs.video does); `thumb_local` = our copy, used only as fallback (works locally, not on Pages).
 - `index.html`: archive grid of all 6,740 films in the refs.video layout (own name "Videos Reference", own branding). Search, source pills, Browse panel (categories incl. Launch films and "No category yet" / industry incl. "No industry yet" / style / launch tags / shape, then a Brands row), unconfirmed filter, grid/list, 24-per-page pagination in a floating bar at the bottom, state in the URL. Works at phone width (390px).
 - `video.html?id=`: film page. X plays inline from video.twimg.com; App Store via hls.js (jsdelivr; Chrome's native HLS claims support but fails); YouTube via youtube-nocookie iframe (needs the http server, not file://); TikTok iframe attempt. Group tags, "Films like this" by shared groups. Analysis sections are placeholders.
 - `analysis.html`: the analysis plan (our own pipeline; refs.video's public method as a checklist; Haiku vs Sonnet; time/cost; order of work).
