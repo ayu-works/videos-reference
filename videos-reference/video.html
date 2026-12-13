@@ -30,6 +30,35 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const TH = (f) => f.thumb || f.thumb_local || "";
 const thumbImg = (f, extra = "") => TH(f) ? `<img src="${esc(TH(f))}" data-alt="${f.thumb && f.thumb_local ? esc(f.thumb_local) : ""}" alt="" ${extra} referrerpolicy="no-referrer" onerror="thumbFail(this)">` : "";
 window.thumbFail = (img) => { const a = img.dataset.alt; if (a) { img.dataset.alt = ""; img.src = a; } else img.style.visibility = "hidden"; };
+// "Copy prompt": a prompt to paste into Claude to study this film's style and make a video like it
+function stylePrompt(f) {
+  const lab = (kind) => (f.groups || []).filter((k) => G[k] && G[k].kind === kind).map((k) => G[k].label).join(", ");
+  const shape = { "9x16": "vertical 9:16", "1x1": "square 1:1", "16x9": "landscape 16:9" }[f.aspect] || "unknown";
+  const lines = [
+    "I want to make a video in the style of this reference film.",
+    "",
+    "Reference film:",
+    `- Title: ${f.title || "(none)"}`,
+    f.brand ? `- Made for: ${f.brand}` : undefined,
+    `- Watch it: ${f.url}`,
+    f.duration ? `- Length: ${f.duration}` : undefined,
+    `- Shape: ${shape}`,
+    `- Posted on: ${f.source}`,
+    lab("category") ? `- Category: ${lab("category")}` : undefined,
+    lab("industry") ? `- Industry: ${lab("industry")}` : undefined,
+    lab("style") ? `- Style: ${lab("style")}` : undefined,
+    lab("tag") ? `- Tags: ${lab("tag")}` : undefined,
+    f.caption ? `- Original caption: "${f.caption}"` : undefined,
+    "",
+    "Please:",
+    "1. Watch the film (or, if you can't open it, work from the details above and say so) and describe its style: pacing and cut rhythm, the hook in the first 3 seconds, camera and motion, typography and on-screen text, colour and light, music and sound, voiceover, and how it ends.",
+    "2. Turn that into a reusable style guide: shot-by-shot beat sheet with timings, a shot list, type and colour rules, and sound notes.",
+    "3. Ask me what my product or subject is, then write a script and shot list for my own video in this same style, at the same length and shape.",
+    "4. Tell me how to make it without a film crew (screen recording, code-built animation, AI video tools, or stock footage) and what to watch out for.",
+  ];
+  return lines.filter((l) => l !== undefined).join("\n");
+}
+const G = Object.fromEntries((window.GROUPS || []).map((g) => [g.key, g]));
 const id = new URLSearchParams(location.search).get("id");
 const f = F.find((x) => x.id === id) || F[0];
 document.getElementById("nav-random").onclick = (e) => { e.preventDefault(); location.href = "video.html?id=" + encodeURIComponent(F[Math.floor(Math.random() * F.length)].id); };
@@ -122,6 +151,7 @@ if (!f) {
       <div class="byline"><span class="av">${esc((f.brand || "?").charAt(0).toUpperCase())}</span><div>For <b>${esc(f.brand || "Unknown brand")}</b><small>${esc(f.source)} · ${f.verified ? "source confirmed" : "source not confirmed"}</small></div></div>
       <div class="actions">
         <a class="btn solid" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">Watch on ${esc(f.source)} ↗</a>
+        <button class="btn primary" id="copy-prompt" title="Copies a prompt you can paste into Claude to make a video in this film's style">Copy prompt</button>
         <button class="btn" id="copy">Copy link</button>
         ${TH(f) ? `<a class="btn" href="${esc(TH(f))}" target="_blank" rel="noopener noreferrer">Thumbnail</a>` : ""}
       </div>
@@ -161,6 +191,12 @@ if (!f) {
 
   document.getElementById("play")?.addEventListener("click", () => startPlayer(f));
   attachHls();
+  document.getElementById("copy-prompt").onclick = async (e) => {
+    const t = stylePrompt(f);
+    try { await navigator.clipboard.writeText(t); e.target.textContent = "Prompt copied"; }
+    catch { window.prompt("Copy this prompt:", t); }
+    setTimeout(() => (e.target.textContent = "Copy prompt"), 1800);
+  };
   document.getElementById("copy").onclick = async (e) => {
     try { await navigator.clipboard.writeText(f.url); e.target.textContent = "Copied"; } catch { e.target.textContent = f.url; }
     setTimeout(() => (e.target.textContent = "Copy link"), 1500);
