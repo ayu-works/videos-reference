@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discussion · Videos Reference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="index.html"><i></i>Videos Reference</a>
+    <nav><a href="index.html">Archive</a><a href="analysis.html">Analysis</a><a href="discussion.html" aria-current="page">Discussion</a></nav>
+  </header>
+
+  <article class="doc">
+    <p class="eyebrow">Discussion · open</p>
+    <h1>Turning the references into real videos</h1>
+    <p class="lede">You're not a film producer or an animator, and you shouldn't need to be. The analysis tells us how great videos of each type are built. This page is about the next step: which ways of making a video fit you, and what we decide before building anything. Write your answers in the boxes; they save in this browser, and "Copy my answers" puts them on your clipboard to paste to me.</p>
+
+    <section>
+      <h2>The loop we're aiming for</h2>
+      <ol class="loop">
+        <li><b>Brief</b><span>Product, audience, where it will be posted, length</span></li>
+        <li><b>Pick references</b><span>The closest group and the 5–8 most similar films</span></li>
+        <li><b>Blueprint</b><span>Script, timed shot list, type, motion and sound direction</span></li>
+        <li><b>Build</b><span>One of the paths below</span></li>
+        <li><b>Check</b><span>Measure the render against the references; score and fixes</span></li>
+        <li><b>Fix and ship</b><span>Apply the fixes, export for each platform</span></li>
+      </ol>
+      <p>The check step matters most for someone without an animator's eye: instead of "does this feel right?", you get "the hook is 1.2 s slower than the references; cut shot 3 by 14 frames".</p>
+    </section>
+
+    <section>
+      <h2>Paths to making the video</h2>
+      <div class="paths">
+        <div class="path">
+          <p class="tagline">A · Code-built motion graphics</p>
+          <h3>Claude writes the video as code</h3>
+          <p>A framework such as Remotion (React for video) renders type, UI, shapes and transitions from code. Claude writes and edits the code from the blueprint; you review renders and say what to change.</p>
+          <dl><dt>Fits</dt><dd>Kinetic type, UI animation, SaaS and app launches, data visualisation, logo reveals: the biggest groups in the archive</dd>
+          <dt>Strengths</dt><dd>Exact timing, sharp text, brand colours and fonts, fully repeatable, cheap to change</dd>
+          <dt>Limits</dt><dd>No real footage or realistic 3D; complex illustration is hard</dd>
+          <dt>Your role</dt><dd>Give feedback on renders</dd></dl>
+        </div>
+        <div class="path">
+          <p class="tagline">B · AI video generation</p>
+          <h3>Generate shots from prompts</h3>
+          <p>Tools such as Veo, Runway or Kling turn the blueprint's shot prompts into clips, which are then cut together with sound.</p>
+          <dl><dt>Fits</dt><dd>Teasers, film + music, cinematic product moods, 3D-looking shots, b-roll</dd>
+          <dt>Strengths</dt><dd>Footage and worlds you couldn't film</dd>
+          <dt>Limits</dt><dd>Hard to keep a product or character consistent; text and UI often garble; less control over exact timing; paid credits</dd>
+          <dt>Your role</dt><dd>Pick the best takes</dd></dl>
+        </div>
+        <div class="path">
+          <p class="tagline">C · Screen recording, styled</p>
+          <h3>Record the product, polish automatically</h3>
+          <p>Record real use of the product, then add automatic zooms, cursor smoothing, backgrounds and captions (tools like Screen Studio, or our own code).</p>
+          <dl><dt>Fits</dt><dd>Product demos, explainers, the proof moments inside launches</dd>
+          <dt>Strengths</dt><dd>Fast, honest, shows the real product</dd>
+          <dt>Limits</dt><dd>Looks like a demo, not a film, unless combined with A</dd>
+          <dt>Your role</dt><dd>Do the recording</dd></dl>
+        </div>
+        <div class="path">
+          <p class="tagline">D · Hybrid (likely the real answer)</p>
+          <h3>Code for type and UI, AI for the rest</h3>
+          <p>Path A as the backbone (structure, type, UI, timing), screen recordings for proof moments, AI clips where footage is needed, plus an AI voice and music.</p>
+          <dl><dt>Fits</dt><dd>Most launch films, which mix these shot types</dd>
+          <dt>Strengths</dt><dd>Each shot made the way it's best made; the analysis tells us how each reference shot was made</dd>
+          <dt>Limits</dt><dd>More moving parts to set up once</dd>
+          <dt>Your role</dt><dd>Review, choose, approve</dd></dl>
+        </div>
+        <div class="path">
+          <p class="tagline">E · Hand it to a person</p>
+          <h3>The blueprint as a brief for an editor</h3>
+          <p>A freelance editor or motion designer gets the blueprint, the reference films and the check scores as a precise brief.</p>
+          <dl><dt>Fits</dt><dd>High-stakes launches, styles we can't automate yet</dd>
+          <dt>Strengths</dt><dd>Human craft, with the brief and checks keeping quality on target</dd>
+          <dt>Limits</dt><dd>Cost and turnaround per video</dd>
+          <dt>Your role</dt><dd>Commission and approve</dd></dl>
+        </div>
+      </div>
+      <p class="callout"><b>My starting suggestion:</b> begin with path A for one video type (say, a SaaS or app launch film in kinetic type and UI animation), because it is the most controllable and the easiest to check against references. Add C for proof moments and B for footage once A works.</p>
+    </section>
+
+    <section>
+      <h2>What the analysis needs to give each path</h2>
+      <table class="spec">
+        <thead><tr><th>Path</th><th>What it uses from the analysis</th></tr></thead>
+        <tbody>
+          <tr><td>A · Code</td><td>Shot table in frames, transition types and lengths, type sizes and positions, palette, easing of moves, beat grid to cut on</td></tr>
+          <tr><td>B · AI video</td><td>Shot descriptions and framing, camera moves, lighting and colour, shot lengths, prompts per shot</td></tr>
+          <tr><td>C · Screen</td><td>Where proof moments sit, how long they hold, zoom and cursor patterns, caption style</td></tr>
+          <tr><td>D · Hybrid</td><td>How each reference shot was made (code, footage, 3D, AI, screen), so each of ours uses the right method</td></tr>
+          <tr><td>E · Person</td><td>The whole blueprint, the reference films, and the check scores</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Questions to decide</h2>
+      <div class="qs" id="qs"></div>
+      <div class="qactions"><button class="btn solid" id="copy">Copy my answers</button><span id="copied"></span></div>
+    </section>
+  </article>
+
+  <footer><span>Videos Reference · local archive</span><span>Answers save in this browser only</span></footer>
+</div>
+<script>
+const QS = [
+  ["types", "Which kinds of video do you need first?", "For example: SaaS launch, app launch, App Store preview, product demo, explainer, teaser, short vertical clips."],
+  ["products", "For which products or brands?", "And what do you already have: logo, fonts, colours, screen recordings, footage, a voice?"],
+  ["path", "Which path appeals to you to start with?", "A code-built, B AI video, C screen recording, D hybrid, E hand to a person. Any you'd rule out?"],
+  ["involvement", "How hands-on do you want to be?", "From \"give a brief, get a finished video\" to reviewing every step."],
+  ["voice", "Voice or no voice?", "Your own voice, an AI voice, or music and on-screen text only."],
+  ["where", "Where will the videos be posted?", "X, YouTube, LinkedIn, App Store, website. This decides aspect ratios and lengths."],
+  ["budget", "Any budget for paid tools?", "AI video credits, voice, music. Path A can run on nothing but your Mac."],
+  ["refs", "Three films from the archive that feel like what you want", "Paste their titles or REF numbers. This anchors the style better than any description."],
+  ["other", "Anything else", "Concerns, ideas, constraints."],
+];
+const KEY = "vr-discussion";
+const saved = JSON.parse(localStorage.getItem(KEY) || "{}");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+document.getElementById("qs").innerHTML = QS.map(([k, q, h], i) => `<label class="q"><span class="qn">${String(i + 1).padStart(2, "0")}</span><span class="qt"><b>${esc(q)}</b><small>${esc(h)}</small><textarea data-k="${k}" rows="3" placeholder="Your answer">${esc(saved[k] || "")}</textarea></span></label>`).join("");
+document.getElementById("qs").addEventListener("input", (e) => { if (e.target.dataset.k) { saved[e.target.dataset.k] = e.target.value; localStorage.setItem(KEY, JSON.stringify(saved)); } });
+document.getElementById("copy").onclick = async () => {
+  const text = QS.filter(([k]) => (saved[k] || "").trim()).map(([k, q]) => `${q}\n${saved[k].trim()}`).join("\n\n") || "(no answers yet)";
+  try { await navigator.clipboard.writeText(text); document.getElementById("copied").textContent = "Copied. Paste it to Claude."; }
+  catch { document.getElementById("copied").textContent = "Couldn't copy; select the text manually."; }
+};
+</script>
+</body>
+</html>

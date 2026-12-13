@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analysis plan · Videos Reference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="index.html"><i></i>Videos Reference</a>
+    <nav><a href="index.html">Archive</a><a href="analysis.html" aria-current="page">Analysis</a><a href="discussion.html">Discussion</a></nav>
+  </header>
+
+  <article class="doc">
+    <p class="eyebrow">Plan · draft for review</p>
+    <h1>How the analysis will run</h1>
+    <p class="lede">We build our own pipeline. Every film goes through the same steps, so a number on one film means the same thing on every other. Our own code measures. A Claude model looks at the frames and writes the blueprint. Then each group gets a formula built from all of its films.</p>
+
+    <section>
+      <h2>What refs.video does, and what our first plan missed</h2>
+      <p>refs.video describes its method on its <a href="https://refs.video/how-we-measure" target="_blank" rel="noopener">How we measure</a> page and in the public description of its analysis tool. We read those only to learn what is possible; we don't use their code. Compared with what they measure, my first plan (cuts, frames, palette, transcript) left out a lot:</p>
+      <table class="spec">
+        <thead><tr><th>Area</th><th>refs.video measures</th><th>Our first plan</th></tr></thead>
+        <tbody>
+          <tr><td>Shots</td><td>Cuts snapped to the exact frame, plus hidden cuts and dips found on a second pass</td><td>Cuts only</td></tr>
+          <tr><td>Transitions</td><td>Each one typed: hard cut, fade, flash, whip, zoom, dissolve, wipe, with its length in frames</td><td class="miss">Missing</td></tr>
+          <tr><td>Camera and motion</td><td>Pan, tilt, zoom and roll per shot from optical flow, with easing; motion energy; animation on ones or twos; 24 fps strips of animation inside long shots</td><td class="miss">Missing</td></tr>
+          <tr><td>Type on screen</td><td>Every word read (Apple Vision on your Mac), with first and last appearance, position, size, and the smallest size readable on a phone</td><td class="miss">Missing</td></tr>
+          <tr><td>Colour and light</td><td>Five-colour palette per shot, highlight colours, brightness every 0.25 s, ends on black or not</td><td>Palette only</td></tr>
+          <tr><td>Music</td><td>Tempo, beats and downbeats with a confidence score, sections (intro, drop, outro), hits and whooshes matched to cuts</td><td class="miss">Missing</td></tr>
+          <tr><td>Voice</td><td>Transcript with word timings, words a minute, pauses, emphasis, pitch</td><td>Transcript only</td></tr>
+          <tr><td>Loudness</td><td>Integrated LUFS, true peak, loudness range</td><td>Loudness only</td></tr>
+          <tr><td>How it was made</td><td>Per shot: code-built motion, 3D render, live action, AI video, screen recording, still with pan and zoom</td><td class="miss">Missing; matters a lot for choosing how to make yours</td></tr>
+          <tr><td>Checking a remake</td><td>Scores a new render out of 100 against the reference and lists fixes in frames</td><td class="miss">Missing; the most useful part for a non-animator</td></tr>
+          <tr><td>Across films</td><td>A formula: what stays constant across several films and what the standouts do differently</td><td>Planned as "playbooks"</td></tr>
+        </tbody>
+      </table>
+      <p class="callout"><b>Decision:</b> we build our own pipeline that covers all of these areas, written for this project, and we don't use refs.video's tool or its code. Their list is our checklist of what a complete analysis measures. The building blocks are general-purpose: ffmpeg (already on your Mac), a local speech-to-text model, a computer-vision library for motion and optical flow, an audio library for beats, and Apple's built-in text recognition. See the open question at the end.</p>
+    </section>
+
+    <section>
+      <h2>What happens to one film</h2>
+      <ol class="steps">
+        <li><b>Download.</b> The 720p video: X files we already know the address of, YouTube via a downloader. It is deleted after measuring, so each film ends up as a folder of a few MB.</li>
+        <li><b>Measure (our code, no AI).</b> Everything in the table above. Expect a few minutes per film on your Mac; music beats and text reading are usually the slow parts. We'll time it in the trial.</li>
+        <li><b>Draw frame sheets.</b> Labelled stills a model can read:
+          <ul>
+            <li><i>Hook:</i> the first 3 seconds every 0.25 s</li>
+            <li><i>Shots:</i> one frame from the middle of every shot</li>
+            <li><i>Transitions:</i> 14 frames around every cut, the change frame outlined</li>
+            <li><i>Motion:</i> 24 fps strips where things animate inside a shot</li>
+            <li><i>Timeline:</i> the whole film at fixed steps</li>
+          </ul></li>
+        <li><b>Look and write (Claude).</b> The model reads the numbers and every sheet, lines up picture with sound and words, and writes the blueprint around the measured sections. Our code then checks the text against the measurements, so timings in the writing can't drift from the real ones.</li>
+        <li><b>Save to the site.</b> The blueprint, timeline and sheets land in <code>videos-reference/analysis/&lt;film&gt;/</code> and fill the empty sections on the film page: cut map, Measured panel, Look and sound, Hook sheet, Blueprint.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>The blueprint: 15 plates per film</h2>
+      <div class="plates2">
+        <div><b>01</b> Format in one breath: what the film is, in two sentences</div>
+        <div><b>02</b> Format card: platform, aspect, length, pace, voice, type, sound, structure</div>
+        <div><b>03</b> The hook, frame by frame: the first 3 seconds and why a viewer stays</div>
+        <div><b>04</b> Beat sheet: each section with its job, start and end</div>
+        <div><b>05</b> Shot grammar: shot table in frames, framing, camera moves with numbers</div>
+        <div><b>06</b> Visual style: palette, type spec with sizes, layout boxes, materials</div>
+        <div><b>07</b> Voice and delivery: pace, pauses, emphasis, tone</div>
+        <div><b>08</b> Sound design: beat grid, cues on cuts, loudness, an original music brief</div>
+        <div><b>09</b> Packaging: captions, titles, first and last frame</div>
+        <div><b>10</b> Script template: fill-in-the-blanks script in the same structure</div>
+        <div><b>11</b> Production plan: two routes to make it (for example code-built or AI video)</div>
+        <div><b>12</b> Prompts: for script, voice, visuals, captions and music</div>
+        <div><b>13</b> Edit recipe: how the signature move is built, step by step</div>
+        <div><b>14</b> QA checklist: what to check before publishing</div>
+        <div><b>15</b> Make it yours: other aspects and lengths, plus a recipe prompt with your brand in place of theirs</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Across films: a formula per group</h2>
+      <p>Since every film in the archive counts as a good example, a group's formula comes from what its films share, and where the strongest ones break the pattern on purpose. One formula per refs.video group:</p>
+      <ul>
+        <li><b>Categories:</b> launch films, explainers, film + music, motion design, product demos, teasers, talking head, interactive + 3D</li>
+        <li><b>Industries:</b> SaaS, apps, cars, YC startups, developer tools, fintech, hardware, robotics, crypto</li>
+        <li><b>Styles:</b> kinetic type, UI animation, App Store videos, 3D animation, animated explainers</li>
+      </ul>
+      <p>Each formula gives ranges (length, shots, words a minute, tempo), structure and hook patterns, signature moves with example films, how films in the group are usually made, and a checklist. These ~25 formulas are what we would use day to day; the 3,000 blueprints are the evidence behind them.</p>
+    </section>
+
+    <section>
+      <h2>Haiku or Sonnet?</h2>
+      <table class="spec">
+        <thead><tr><th>Step</th><th>Model</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Download and measure</td><td>None</td><td>Plain code. Free, and the same on every run.</td></tr>
+          <tr><td>Look and write, per film</td><td><b>Sonnet</b></td><td>This step is the taste: reading 6–10 frame sheets, seeing how a whip or a type build is made, explaining why it works. It needs the stronger eye and longer, more careful writing. Haiku is several times cheaper but tends to describe what is on screen without the why, and misses detail in dense sheets.</td></tr>
+          <tr><td>Simple per-film jobs</td><td><b>Haiku</b></td><td>Tagging, pulling fields out of a finished blueprint, checking that files exist and numbers are in range. Short, rule-based work where Haiku is plenty.</td></tr>
+          <tr><td>Formula per group</td><td><b>Opus</b> (or Sonnet at high effort)</td><td>Only about 25 runs, each reading hundreds of blueprints and finding the patterns across them. That is where the strongest model pays off, and it costs little because there are so few runs.</td></tr>
+          <tr><td>Checking a remake</td><td>None, then Sonnet</td><td>Our check is code (measure the render, compare with the reference); a model then turns the score and frame fixes into edits.</td></tr>
+        </tbody>
+      </table>
+      <p class="callout"><b>How we decide it, not guess it:</b> in the trial, run the same 10 films through both Haiku and Sonnet and put the two blueprints side by side on the film page. If Haiku's are close enough, we use it for the full run and save most of the cost.</p>
+    </section>
+
+    <section>
+      <h2>Time, cost and space</h2>
+      <table class="spec">
+        <tbody>
+          <tr><td>Films to analyse</td><td>About 2,800: the ones that play (X, YouTube, App Store). TikTok can't be downloaded here.</td></tr>
+          <tr><td>Measuring</td><td>Estimate 2–4 minutes a film. Four at a time on your Mac: roughly 25–40 hours in total, so a few nights, group by group. The trial will give the real number.</td></tr>
+          <tr><td>Model tokens</td><td>Roughly 30–50k a film (frame sheets plus numbers in, blueprint out): on the order of 100M for all films with Sonnet. The link extraction used about 4M.</td></tr>
+          <tr><td>Disk</td><td>A few MB a film once the video is deleted: about 10 GB for everything. Your Mac has about 300 GB free.</td></tr>
+          <tr><td>One-time setup</td><td>A YouTube downloader, Python libraries for vision and audio, and a local speech-to-text model (a few hundred MB). Nothing is installed until you agree.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Order of work</h2>
+      <ol class="steps">
+        <li><b>Build the measuring code.</b> Shots and transitions first, then type, colour, sound and voice, then the frame sheets. Test each part on a handful of films and compare with what refs.video shows on the same film.</li>
+        <li><b>Trial: 40 films.</b> Five from each of eight groups. Ten of them run through both Haiku and Sonnet.</li>
+        <li><b>Review together on the site.</b> Are the blueprints sharp? Is anything missing for how you want to make videos? Haiku or Sonnet? Adjust before scaling up.</li>
+        <li><b>Full run, by group.</b> Start with the groups you need first (see Discussion). Measuring runs overnight; the writing runs as a workflow of agents, as with the links.</li>
+        <li><b>Group formulas.</b> Once a group is done, write its formula and checklist.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>What the analysis can't tell us</h2>
+      <ul>
+        <li>The numbers describe what makers published. They don't say what converted or what audiences preferred, and a median is a reference point, not a target.</li>
+        <li>Heavily stylised or very fast type is sometimes misread, so text counts run slightly low.</li>
+        <li>About a third of launch films have no steady beat (ambient beds, speech only); their tempo is left blank rather than guessed.</li>
+        <li>The model's "why it works" is an informed reading, not a fact. The measurements are there so it can be checked.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Open question before we build</h2>
+      <p>"Our own" can mean two levels. <b>A:</b> our own code on top of general-purpose building blocks (ffmpeg, a speech-to-text model, vision and audio libraries), the same way any app uses them. <b>B:</b> our own code only, with ffmpeg, which is already installed. B is possible but much weaker on beats, optical flow and transcripts. My recommendation is A. Tell me which you want.</p>
+    </section>
+  </article>
+
+  <footer><span>Videos Reference · local archive</span><span>Our own pipeline; refs.video's public method used only as a checklist</span></footer>
+</div>
+</body>
+</html>

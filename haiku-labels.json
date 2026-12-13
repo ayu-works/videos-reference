@@ -1,0 +1,7232 @@
+{
+ "2103273003555402193": {
+  "title": "Generate Button Motion Study Built with Opus 5.5",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2103494418477260830": {
+  "title": "Blackwell Silicon Data Center 3D Scene from Opus 5.5",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2103510103622308152": {
+  "title": "Liquid Glass Gradient Study Made with Opus 5.5",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2102519201554690273": {
+  "title": "Letters Abroad Envelope App Built with Opus 5.5",
+  "brand": "Claude",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2102566466121797767": {
+  "title": "Mongol Conquests Atlas App Built in One Shot",
+  "brand": "Claude",
+  "category": "product-demos",
+  "industry": "",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "before-after"
+  ],
+  "confidence": "medium"
+ },
+ "2102503027340988559": {
+  "title": "Opus 5.5 Agent Working From One Prompt",
+  "brand": "Claude",
+  "category": "product-demos",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2103094473882509700": {
+  "title": "iPhone Duo Foldable Home Screen Concept",
+  "brand": "Ramesh Srivats",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2103835273813496100": {
+  "title": "Develop From Screen to Wall Kinetic Type Piece",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2103749509616648627": {
+  "title": "Orange Badge Burst Animation Built with Opus 5.5",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2040931043658567916": {
+  "title": "Manim Skill Introduction for Hermes Agent",
+  "brand": "Nous Research",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2096082580554777041": {
+  "title": "Steam Atlas Interactive Locomotive Study in Three.js",
+  "brand": "Tom Krcha",
+  "category": "interactive-3d",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2102645793828036643": {
+  "title": "78-Second Animated Film Built with Opus 5.5",
+  "brand": "Claude",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1748337010191077462": {
+  "title": "Making Apple Vision Pro Pre-Order Film",
+  "brand": "Apple Vision Pro",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1778045322654003448": {
+  "title": "Udio Music App Introduction with Glitch Visuals",
+  "brand": "Udio",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1929870704968606029": {
+  "title": "Nothing Phone 3 Dot Matrix Teaser",
+  "brand": "Nothing",
+  "category": "teasers",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1975920588372771249": {
+  "title": "Framer Logo Motion Design on Blue Grid",
+  "brand": "Framer",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2017622374258991276": {
+  "title": "The Hairy Ball Theorem Explainer Opener",
+  "brand": "3Blue1Brown",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1995495003062448621": {
+  "title": "Studypaths Logo Design Animation",
+  "brand": "Studypaths",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2003103841898975293": {
+  "title": "Tenzai Labs Logo Design Animation",
+  "brand": "Tenzai Labs",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2049126632267403351": {
+  "title": "Brilliant Logo Design Animation",
+  "brand": "Brilliant",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2082844162928381956": {
+  "title": "Introducing Gemini Robotics 2 Robot Launch",
+  "brand": "Google DeepMind",
+  "category": "launch",
+  "industry": "robotics",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2082811982034747827": {
+  "title": "Raycast Screen Awareness Launch Film",
+  "brand": "Raycast",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-9RI5UmdbMhU": {
+  "title": "Lipstick and Cream 3D Product Animation",
+  "brand": "ALEKSANDR CHEMERKO",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2035625121231303027": {
+  "title": "Expandable Tab Bar UI Animation",
+  "brand": "CR7",
+  "category": "product-demos",
+  "industry": "",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-F-oLLqILsAU": {
+  "title": "Untitled YouTube Film with No Details",
+  "brand": "",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-LprbypHhKSQ": {
+  "title": "Pixel 10 Camera Photo Choice Feature in Spanish",
+  "brand": "Google Pixel 10",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-d5nqL2vF3ko": {
+  "title": "Replit Free Launch With Captioned Live Action",
+  "brand": "Replit",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-b-l_3EnvJhw": {
+  "title": "Introducing Duolingo Math With Cube Characters",
+  "brand": "Duolingo",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-30AAZpRPHDM": {
+  "title": "Why Kissing Is So Complicated, Explained",
+  "brand": "Duolingo",
+  "category": "explainers",
+  "industry": "app",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-LINt2bo8VTA": {
+  "title": "Why Avocados Are Such a Big Deal",
+  "brand": "Duolingo",
+  "category": "explainers",
+  "industry": "app",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-MtlvqQdn8qE": {
+  "title": "The Duolingo Guide to Partying",
+  "brand": "Duolingo",
+  "category": "explainers",
+  "industry": "app",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-kPnjgaaYnVU": {
+  "title": "Why You Are So Dramatic, Animated Skit",
+  "brand": "Duolingo",
+  "category": "explainers",
+  "industry": "app",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-o542lxuC1Ns": {
+  "title": "Fifty Million Americans Do This, Explained",
+  "brand": "Duolingo",
+  "category": "explainers",
+  "industry": "app",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-s6Ak5USXChQ": {
+  "title": "The Diminutive Filter Your Mom Uses",
+  "brand": "Duolingo",
+  "category": "explainers",
+  "industry": "app",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1757194474973769884": {
+  "title": "Procedural Shader Terrain Rendered in Code",
+  "brand": "yonatan",
+  "category": "interactive-3d",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1991831328124473405": {
+  "title": "Animated Gum Packet Motion Study",
+  "brand": "Victor V.",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1900582223318765824": {
+  "title": "Clocks iOS App Standby Launch",
+  "brand": "Clocks",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-5MXsvu1HW6M": {
+  "title": "Glossier Lip Enhancer Kinetic Type Launch",
+  "brand": "Glossier",
+  "category": "launch",
+  "industry": "",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-5DVAS835jQI": {
+  "title": "CMF Phone, Buds and Watch Reveal",
+  "brand": "Nothing",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-746Ft0J8c9A": {
+  "title": "Unidentified YouTube Film, Details Unavailable",
+  "brand": "",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-DeHSbumVPRU": {
+  "title": "Framer and Work Louder Coming Soon Teaser",
+  "brand": "Framer",
+  "category": "teasers",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "yt-2pwLn11rS-4": {
+  "title": "Unidentified YouTube Film, Details Unavailable",
+  "brand": "",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-3wHzRUYsjNY": {
+  "title": "Logitech MX Master 4 Haptic Mouse Reveal",
+  "brand": "Logitech",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-D-MPcFwE3n4": {
+  "title": "NiiroCore: The Second Cycle of Humanity",
+  "brand": "Gossip Goblin",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-8my0tKNQLH0": {
+  "title": "Cosmetic Brushes in 3D Product Animation",
+  "brand": "Krešendo Kreativa",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-BnzPZa1z7KE": {
+  "title": "Mr Doodle Introduces Himself at His Wall",
+  "brand": "Adobe Creative Cloud",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt--jripWHy4sw": {
+  "title": "Molly Baz Recipe Turned Into a Video",
+  "brand": "Apple",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-9hH9DOdX6gM": {
+  "title": "Signature Comfort Plus Mouse Reveal",
+  "brand": "Logitech",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-5Ai511vNdtY": {
+  "title": "Framer F1 Device Launch Reveal",
+  "brand": "Framer",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "yt-9AN6FcmmAMM": {
+  "title": "Nike Sleep Well NY Basketball Ad Film",
+  "brand": "Nike",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-DFoHJW3Iwdo": {
+  "title": "Shake N Play Buildable Blush Application",
+  "brand": "Fenty Beauty",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "yt-0PgvHAmnBaU": {
+  "title": "Framer F1 Shipping Launch Film",
+  "brand": "Framer",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "yt-6yysYeHiPDQ": {
+  "title": "First Look at Pixel Watch 5",
+  "brand": "Google",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt--eckuctHcoc": {
+  "title": "First Look at the Pixel 11 Family",
+  "brand": "Google",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-36OGiJdBhQM": {
+  "title": "Dyson CameraJet Toothbrush and Flosser Introduction",
+  "brand": "Dyson",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-BVxaqMy0uTA": {
+  "title": "Fastest Spacecraft Speed Graph With Sound",
+  "brand": "Sneaky Numbers",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-6WMO9RNtIEs": {
+  "title": "Inflation Rate Graph Imagined With Sound",
+  "brand": "Sneaky Numbers",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-71-iyG_6Y1Y": {
+  "title": "Earthquake Magnitude Graph With Sound",
+  "brand": "Sneaky Numbers",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-0K5mWCR-BWs": {
+  "title": "Nothing Headphone 1 Pro Glass Detail Film",
+  "brand": "Nothing",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "yt-Ct0woSYjoIg": {
+  "title": "World GDP Shares Redrawn as a Treemap",
+  "brand": "One Chart",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-Mmo4AHZRZtg": {
+  "title": "GoPro MAX 2 Product Reveal",
+  "brand": "GoPro",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-MzJZuaJkX_0": {
+  "title": "Pixel Watch 5 Unboxing",
+  "brand": "Google",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-TtIrFvWoY8E": {
+  "title": "NASA Climate Spiral of Yearly Temperatures",
+  "brand": "NASA Scientific Visualization Studio",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-I6EnXjZY6A0": {
+  "title": "CMF Phone 1 Interchangeable Case Launch",
+  "brand": "CMF by Nothing",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-SKxEb5LVyd8": {
+  "title": "DJI Neo Palm-Sized Vlog Drone Introduction",
+  "brand": "DJI",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-KLQxIlfqMQg": {
+  "title": "DJI Mavic 4 Pro Introduction",
+  "brand": "DJI",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-QAhM_dWO72k": {
+  "title": "First Look at Android XR Glasses",
+  "brand": "Google",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-TeeF_Hm9wK4": {
+  "title": "AI Narrated Story of the Tenth Cycle",
+  "brand": "Gossip Goblin",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-MVR1lWW8rFY": {
+  "title": "Twelfth Cycle of Humanity Warnings Story",
+  "brand": "Gossip Goblin",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-HyKdTSbc1ZM": {
+  "title": "Galaxy Z Fold7 200MP Camera POV",
+  "brand": "Samsung",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-H-Vqu4wN8ik": {
+  "title": "Mauryan Empire Episode on the Atlantis Story",
+  "brand": "Gossip Goblin",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-HNMd1siqOlE": {
+  "title": "DJI Osmo 360 8K Camera Introduction",
+  "brand": "DJI",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-Mn3UCs1Vgvk": {
+  "title": "Untitled YouTube Film, Details Unavailable",
+  "brand": "",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-SSGdeY9osNU": {
+  "title": "DJI Mic 3 Wireless Microphone Introduction",
+  "brand": "DJI",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-H1p1Jlj2yog": {
+  "title": "DJI Osmo Nano Camera Introduction",
+  "brand": "DJI",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-S4qkMsPTtsE": {
+  "title": "Twelve Thousand Years of Population Shift in Hexes",
+  "brand": "Howtown",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-IU2uLv3TjAU": {
+  "title": "Adobe Express Safe Zones Feature Walkthrough",
+  "brand": "Adobe Express",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-WJxDLtYwVsk": {
+  "title": "iPhone 17e Storage Ad With a Hamster",
+  "brand": "iPhone 17e",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-F7jRqt35Aao": {
+  "title": "iPhone 17e Durability Ad on a Table Edge",
+  "brand": "iPhone 17e",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-WFNAuux-RBE": {
+  "title": "Samsung Micro RGB Brand Film in a Spotlight",
+  "brand": "Samsung Micro RGB",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-NNIK86faGPE": {
+  "title": "How Anti-Theft Ink Tags Ruin Stolen Clothing",
+  "brand": "Zack D. Films",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-NkL9YaDqNTU": {
+  "title": "Truck Exhaust Turned Into Ink, Explained",
+  "brand": "Zack D. Films",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-P0xEjb7Th6Q": {
+  "title": "How Photicular Books Create Their Motion Effect",
+  "brand": "Zack D. Films",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-POPV5b-k-20": {
+  "title": "Zendaya Dream On Campaign Film",
+  "brand": "On",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-_OwEh1h33X8": {
+  "title": "Nothing Phone (2) Launch Wrapped in Tentacles",
+  "brand": "Nothing Phone (2)",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "yt-_fI--z7jPzQ": {
+  "title": "MacBook Neo in Citrus Colour Launch",
+  "brand": "MacBook Neo",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-lTp6G6RzWAU": {
+  "title": "Dyson Supersonic Travel Hair Dryer Reveal",
+  "brand": "Dyson Supersonic Travel",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-op8HMCB5JnQ": {
+  "title": "Ellie Dixon Records Debut Album in Her Bedroom",
+  "brand": "Apple",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-lToQzQGJjAs": {
+  "title": "Framer Designed for What Is Next Teaser",
+  "brand": "Framer",
+  "category": "teasers",
+  "industry": "saas",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-eLeNEeAdsvk": {
+  "title": "Purple Spiked-Head Device Product Shot",
+  "brand": "",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "low"
+ },
+ "yt-mwC5SjS1mJQ": {
+  "title": "Jev Is Not an LLM, Explained in Text Cards",
+  "brand": "Jev",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-YTcmvhhCFZI": {
+  "title": "Gemini Launch Ad on a Google Homepage",
+  "brand": "Gemini",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-km5sFgVOdU0": {
+  "title": "Red-Eyed Overseer Controls Humanity's First Cycle",
+  "brand": "Gossip Goblin",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-i1RqviLDKLU": {
+  "title": "Elderly Man Speaks in the Second Cycle",
+  "brand": "Gossip Goblin",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-jOUqLqlw39E": {
+  "title": "Samba Films Poem Shot on a Mac Laptop",
+  "brand": "Apple",
+  "category": "film-music",
+  "industry": "",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-jQK-S-HyHgc": {
+  "title": "Annie Choi Turns a Sketch Into a Fashion Film",
+  "brand": "Apple",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-fDSUGi7iQeE": {
+  "title": "LEGO Footballers in Action for Nike Collection",
+  "brand": "Nike Football x LEGO",
+  "category": "launch",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-hj6-XXuohLM": {
+  "title": "LEGO Footballer Nike Mission Film",
+  "brand": "Nike Football x LEGO",
+  "category": "film-music",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-enKUxdTZDHU": {
+  "title": "Which Empire Covered the Most Land Ranking",
+  "brand": "Wil Dobson",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-lRrKvRVtvr8": {
+  "title": "Duolingo Music Mascot Plays Cicada Beats",
+  "brand": "Duolingo Music",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-ghSMd_GZat8": {
+  "title": "Deaths in War as a Sounding Data Graph",
+  "brand": "Sneaky Numbers",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-jx3yiH1M0lc": {
+  "title": "Sabrina vs. The Rider Nike Short Film",
+  "brand": "Nike",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-ZXEz1T6ToZA": {
+  "title": "ChatGPT Weekly Users as a Sounding Graph",
+  "brand": "Sneaky Numbers",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-WaYZzeaN0ZM": {
+  "title": "Cloudsurfer 3 Shoe Surreal Superfoam Ad",
+  "brand": "On",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "yt-xJIBHU-w6wQ": {
+  "title": "DJI Osmo Mobile 7 Series Gimbal Launch",
+  "brand": "DJI",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-rMWaLPlRQxk": {
+  "title": "DJI RS 4 Mini Gimbal Launch",
+  "brand": "DJI",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-qdb56Eb8ba0": {
+  "title": "Gloss Bomb Ice Fruitz Lip Gloss Launch",
+  "brand": "Fenty Beauty",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-tuLYOFB4MfI": {
+  "title": "DJI Mini 5 Pro Drone Launch",
+  "brand": "DJI",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-xegBdXXTCo0": {
+  "title": "Zach King Breaks the Zen Garden Rule",
+  "brand": "Zach King",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-ysxtaOg13q8": {
+  "title": "A Surreal Pod Figure Across Humanity Cycles",
+  "brand": "Gossip Goblin",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-qBc27S8Xw_M": {
+  "title": "MiiMii's Joyloop in the Twelfth Cycle",
+  "brand": "Gossip Goblin",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-wjEiufa8TXc": {
+  "title": "Something New Coming to Premiere Pro",
+  "brand": "Adobe Premiere Pro",
+  "category": "teasers",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-yWhG_KlbRzo": {
+  "title": "Nike Football LEGO Airport Animated Ad",
+  "brand": "Nike",
+  "category": "film-music",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-pZVvIO7x3vE": {
+  "title": "Sabrina 4 Play Light Shoe Launch Film",
+  "brand": "Nike",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-v48I6_4YGI4": {
+  "title": "Don't Sleep on the Ja 4 Kinetic Type",
+  "brand": "Nike",
+  "category": "launch",
+  "industry": "",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "yt-w7tLunzO74Q": {
+  "title": "Sabrina vs. Sabrina Glitch Split-Screen Film",
+  "brand": "Nike",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-uFeUFDLOrZk": {
+  "title": "Cloudsurfer 3 Shown as Dotted Superfoam",
+  "brand": "On",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "yt-y4DnsCzJTRQ": {
+  "title": "MacBook Neo Built by Hand in Stop Motion",
+  "brand": "Apple",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2103110908444631120": {
+  "title": "Opus 5.5 Designs a LEGO Microduck",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2103751625932255482": {
+  "title": "Opus 5.5 Redraws a Chimp Scene Side by Side",
+  "brand": "Runable",
+  "category": "product-demos",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "before-after"
+  ],
+  "confidence": "high"
+ },
+ "2103522230957420843": {
+  "title": "Interactive 3D Raised Bed Build Manual",
+  "brand": "Skylar Kitchen",
+  "category": "interactive-3d",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2103997975173439834": {
+  "title": "Sixty Years of 3D Graphics in One Timeline",
+  "brand": "三谷 純 Jun MITANI",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2103535326325055843": {
+  "title": "Violin Score and Animation Made by Opus 5.5",
+  "brand": "ℏεsam",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2000037858111819940": {
+  "title": "Fast Marching Shortest Path Explained Visually",
+  "brand": "Mathelirium",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "medium"
+ },
+ "2102471866635919731": {
+  "title": "An Ant and a Watermelon Short Story",
+  "brand": "Claude",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2103741107225907467": {
+  "title": "Opus 5.5 and Astra Melon Jelly Comparison",
+  "brand": "Claude",
+  "category": "interactive-3d",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "before-after"
+  ],
+  "confidence": "high"
+ },
+ "2102572941699354900": {
+  "title": "Opus 5.5 Animates Its Own TikTok Feed",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2103807453406388538": {
+  "title": "Dopa Drill Kids Math App Walkthrough",
+  "brand": "Dopa Drill",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2103108967194833310": {
+  "title": "Untitled Short Film With No Caption",
+  "brand": "",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2102472218269900876": {
+  "title": "Sweet Tooth Animation Made in One Shot",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2102436001473786054": {
+  "title": "Thirteen Thousand Tile Animated Mosaic in Code",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2103482164193165711": {
+  "title": "Claude Composes Piano Music With Hand-Drawn Animation",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2102437977435893771": {
+  "title": "Claude Draws Every Frame in JavaScript",
+  "brand": "Claude",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1826277550798278804": {
+  "title": "Ideogram 2.0 Text-to-Image Model Launch",
+  "brand": "Ideogram",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2105747870175678740": {
+  "title": "Higgsfield Food Truck Ad Made With GPT Ads",
+  "brand": "Higgsfield AI",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2108166496409248157": {
+  "title": "Real Estate Figure Daily Video Series With HeyGen",
+  "brand": "HeyGen",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1628451044454989825": {
+  "title": "Stripe Tap to Pay Launches on Android",
+  "brand": "Stripe",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1643602926298865666": {
+  "title": "Webflow Tilted Interface Reveal for Space Calendar",
+  "brand": "Webflow",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1660964405893541888": {
+  "title": "Adobe Photoshop Dream Bigger Generative Fill Beta",
+  "brand": "Adobe Photoshop",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1668376486984798213": {
+  "title": "WHOOP Film on Obsessing Over Being the Best",
+  "brand": "WHOOP",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1668606277021499393": {
+  "title": "Generative Recolor Prompt in Illustrator Beta",
+  "brand": "Adobe Illustrator",
+  "category": "product-demos",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1635688521695633408": {
+  "title": "Duolingo Max Subscription Launch Spotlight",
+  "brand": "Duolingo Max",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1666190514608132096": {
+  "title": "Airbnb Wishlists Feature Phone Screen Reveal",
+  "brand": "Airbnb",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1770126482762830028": {
+  "title": "Suno V3 Coming Teaser With Abstract Rings",
+  "brand": "Suno",
+  "category": "teasers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1673319115581161472": {
+  "title": "Nothing and Swedish House Mafia Exclusive Composition",
+  "brand": "Nothing",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1676935461791494144": {
+  "title": "Nothing Ear (2) Black Product Film With Beetle",
+  "brand": "Nothing Ear (2)",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1678788738971848704": {
+  "title": "Nothing Phone (2) Back Design Reveal",
+  "brand": "Nothing Phone (2)",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1699811742216229350": {
+  "title": "Retool AI Summarize Action in the Editor",
+  "brand": "Retool",
+  "category": "product-demos",
+  "industry": "developer-tools",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1706627999007744085": {
+  "title": "CMF by Nothing Buds Pro and Watch Pro Launch",
+  "brand": "CMF by Nothing",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1706733461904445860": {
+  "title": "WHOOP Bottom of the Internet Health Answers Ad",
+  "brand": "WHOOP",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1711788131249520665": {
+  "title": "Brushed Titanium Ring Frozen in Ice",
+  "brand": "Oura",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1764682466202206362": {
+  "title": "Frustrated Worker Reclaims His Team's Day",
+  "brand": "Grammarly",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1785765457217069313": {
+  "title": "Airbnb's Up House Drawn in Crayon",
+  "brand": "Airbnb",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1785787636600475742": {
+  "title": "X-Mansion Airbnb Listing Announced as Special News Report",
+  "brand": "Airbnb",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1786487828102197319": {
+  "title": "Prince's Purple Rain Bedroom Airbnb Tribute",
+  "brand": "Airbnb",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1787517466882757035": {
+  "title": "Airbnb Stay With a Ferrari Museum Hot Lap",
+  "brand": "Airbnb",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1815342066521538647": {
+  "title": "Monzo ATM That Dispenses Sausage Rolls",
+  "brand": "Monzo",
+  "category": "film-music",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1824084462809858331": {
+  "title": "Duolingo Owl Adds Pop Songs to Music Mode",
+  "brand": "Duolingo",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1852393688451653849": {
+  "title": "Claude Reads Images Inside a PDF Flight Plan",
+  "brand": "Claude",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1852380345326354652": {
+  "title": "WHOOP CloudKnit Bands Float Among Clouds",
+  "brand": "WHOOP",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1917253958520996136": {
+  "title": "Vercel Ship 25 Teaser Ripples on Black",
+  "brand": "Vercel",
+  "category": "teasers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1920524260407230647": {
+  "title": "WHOOP 5.0 and MG Launch in Monochrome",
+  "brand": "WHOOP",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1920479019750859002": {
+  "title": "All-New WHOOP X-Ray Device Reveal",
+  "brand": "WHOOP",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1920931962899906942": {
+  "title": "WHOOP Age Dashboard Shows Pace of Aging",
+  "brand": "WHOOP",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "1932438817283174671": {
+  "title": "Duolingo Chess Lessons Launch on iOS",
+  "brand": "Duolingo",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1861771972511961521": {
+  "title": "Spotify Wrapped Teaser Made From Coffee Foam",
+  "brand": "Spotify",
+  "category": "teasers",
+  "industry": "app",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1868589407764361598": {
+  "title": "Year in Monzo Collage of Spending Stickers",
+  "brand": "Monzo",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1930172775148237211": {
+  "title": "Revolut Card Slides Into a Redesigned ATM",
+  "brand": "Revolut",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1960786094536188004": {
+  "title": "Marey Trajectory Control Explained From Image to Video",
+  "brand": "Moonvalley Marey",
+  "category": "explainers",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1963248242080329732": {
+  "title": "Meet Daylight: A Computer for Kids",
+  "brand": "Daylight",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1990468845157376111": {
+  "title": "Revolut Fast Track Airport Luggage Ad",
+  "brand": "Revolut",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2049529444092838116": {
+  "title": "Link by Stripe Wallet for Agents Logo Reveal",
+  "brand": "Link by Stripe",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2026732281210220965": {
+  "title": "Spotify Smart Reorder Sorts Playlists by BPM and Key",
+  "brand": "Spotify",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "medium"
+ },
+ "1952732150928724043": {
+  "title": "Genie 3 Explorable World Model Announcement",
+  "brand": "Google DeepMind",
+  "category": "interactive-3d",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1952770641133781255": {
+  "title": "Gemini Storybook From a Child's Drawing",
+  "brand": "Google Gemini",
+  "category": "product-demos",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1960342037536108930": {
+  "title": "Gemini Native Image Generation and Editing Launch",
+  "brand": "Google Gemini",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2072334891795308614": {
+  "title": "Granola Takes Notes to Android",
+  "brand": "Granola",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1846664212590002193": {
+  "title": "Partiful Launches a Blog With Guest List Logo",
+  "brand": "Partiful",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1869811833550635435": {
+  "title": "Partiful 2024 Recap Through a Glowing Star Door",
+  "brand": "Partiful",
+  "category": "motion",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2067256177193287916": {
+  "title": "Robinhood Presents a Sailing Story Past the Edge",
+  "brand": "Robinhood",
+  "category": "film-music",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1643654336990380032": {
+  "title": "Family Shows Speed Ups in a Send Screen",
+  "brand": "Family",
+  "category": "product-demos",
+  "industry": "crypto",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1648099829711765504": {
+  "title": "Family Wallet Simplifies a Real Token Swap",
+  "brand": "Family",
+  "category": "product-demos",
+  "industry": "crypto",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1768379809292530090": {
+  "title": "Family Adds End-to-End Encrypted Messaging",
+  "brand": "Family",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1893005253827797267": {
+  "title": "Zora Posts Become Instantly Tradable Coins",
+  "brand": "Zora",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1896616047656280324": {
+  "title": "Zora Ticker Teaser Built From Floating Images",
+  "brand": "Zora",
+  "category": "teasers",
+  "industry": "crypto",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1984367709606601196": {
+  "title": "MetaMask Rewards Referral Screen Promo",
+  "brand": "MetaMask",
+  "category": "product-demos",
+  "industry": "crypto",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2056786446636212467": {
+  "title": "Gemini Omni Reveal Over a Sunflower Head",
+  "brand": "Gemini Omni",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2094848572143407483": {
+  "title": "Claude Fable 5.1 and Mythos 5.1 Announcement",
+  "brand": "Claude",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2085806132904214652": {
+  "title": "Airbnb Adds Car Rentals and Itinerary Building",
+  "brand": "Airbnb",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2095416752226087251": {
+  "title": "Uber Launches Autonomous Rides in London",
+  "brand": "Uber",
+  "category": "launch",
+  "industry": "cars",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2001373428159517132": {
+  "title": "The 2025 Partiful After Party Recap",
+  "brand": "Partiful",
+  "category": "motion",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2021298264826384845": {
+  "title": "Partiful Crush News Desk Comedy Skit",
+  "brand": "Partiful",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1791327050013310976": {
+  "title": "Backpack Introduces the Mad Lads VIP Program",
+  "brand": "Backpack",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1927910856517435800": {
+  "title": "Backpack Season 1 Bonus Round Anime Teaser",
+  "brand": "Backpack",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2017061586066952435": {
+  "title": "Backpack Points Teaser in a Dark Light Reveal",
+  "brand": "Backpack",
+  "category": "teasers",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1752753881610911866": {
+  "title": "Shopify Keyboard Pre-Order Reveal in 3D",
+  "brand": "Shopify",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1848519992507035743": {
+  "title": "Untitled X Video With No Details",
+  "brand": "",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1929953749784768633": {
+  "title": "Wispr Flow Launches on the iPhone App Store",
+  "brand": "Wispr Flow",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2005115156716814836": {
+  "title": "Telegram Passkey Login Shown in Profile Screen",
+  "brand": "Telegram Messenger",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1819055589798171089": {
+  "title": "Calm Soundscape Promo With Statue Climbers",
+  "brand": "Calm",
+  "category": "motion",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1823027434339660081": {
+  "title": "Zoom Meetings Ghost Feature Launch Film",
+  "brand": "Zoom",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1831358718975603179": {
+  "title": "reMarkable Color Paper Launch in Dark Light",
+  "brand": "reMarkable",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1835393148488675433": {
+  "title": "reMarkable Pen Close-Up in Essence Film",
+  "brand": "reMarkable",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2021984285356679609": {
+  "title": "Replika Identity Kinetic Type Brand Motion",
+  "brand": "Replika",
+  "category": "motion",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1694668145493946576": {
+  "title": "LG Logo Motion Identity Film",
+  "brand": "LG",
+  "category": "motion",
+  "industry": "hardware",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2099599032037388404": {
+  "title": "Hermes Agent Open for Business Launch Film",
+  "brand": "Nous Research",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2100266421020152114": {
+  "title": "Hermes Agent Plugin Catalog Launch Film",
+  "brand": "Nous Research",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-MSPVq-5sbCg": {
+  "title": "Animated Story of a Toucan's Artificial Beak",
+  "brand": "Zack D. Films",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation",
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-KWbuAjx95-k": {
+  "title": "Animated Short on Taking the Road Less Traveled",
+  "brand": "TED-Ed",
+  "category": "film-music",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-xDNzz8yAH7I": {
+  "title": "Animated Declaration of Independence Facts Short",
+  "brand": "TED-Ed",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-MdM6osj5Jlg": {
+  "title": "Animated Classroom Short on Feeling Isolated",
+  "brand": "TED-Ed",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-N1VSv7-h5Xc": {
+  "title": "3D Animated Men Dig Out a Well Rescue",
+  "brand": "Zack D. Films",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation",
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-CRGWDiIgMZ4": {
+  "title": "3D Animated Cookiecutter Shark Bite Explainer",
+  "brand": "Zack D. Films",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation",
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-8qziPdsnLt0": {
+  "title": "Why Morning Wood Happens, Explained On Camera",
+  "brand": "AsapSCIENCE",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-hPNwqC-fn-0": {
+  "title": "Presenter Explains Pi Digits on a Laptop",
+  "brand": "AsapSCIENCE",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-KBdUnM4aSX0": {
+  "title": "Presenter Explains Altered Face Image Illusion",
+  "brand": "AsapSCIENCE",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-BY4WZuA811A": {
+  "title": "Presenter Sketches a Dating Paradox Chart",
+  "brand": "AsapSCIENCE",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "medium"
+ },
+ "yt-Y4dzIWxFqp8": {
+  "title": "World Cup Ball Design Explained With Arrow Callout",
+  "brand": "Cleo Abram",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-2s6FzCvjZ54": {
+  "title": "Antarctic Ice Explainer on the Atmosphere",
+  "brand": "Cleo Abram",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-8NwZBXvI8kg": {
+  "title": "Unidentified YouTube Video (No Metadata)",
+  "brand": "",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-x585QtnQ8GM": {
+  "title": "Sun and Planet Orbit Explainer Animation",
+  "brand": "Cleo Abram",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-EuS4GxB678Y": {
+  "title": "News Explainer on a Celebrity Ad Backlash",
+  "brand": "Vox",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-wHwac2ee6_4": {
+  "title": "Explainer on the Russia Plague Case Labs",
+  "brand": "Vox",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-Y5PL5pAa8dE": {
+  "title": "Explainer on What Happened to ISIS",
+  "brand": "Johnny Harris",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-rBPxy_f6m80": {
+  "title": "Animated Map Explainer on Finland and Russia",
+  "brand": "Johnny Harris",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-7D0FhJFUzeA": {
+  "title": "Johnny Harris Explains the US Interest in Greenland",
+  "brand": "Johnny Harris",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-_FsJJGlT4uo": {
+  "title": "Flat Vector Cutaway of a Nuclear Bomb Core",
+  "brand": "Johnny Harris",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-oy733jmEsKA": {
+  "title": "B-1 Bomber Round Trip From Texas to Syria",
+  "brand": "RealLifeLore",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-_aeV-Gbs6dM": {
+  "title": "B-2 Bomber Route From Missouri to Afghanistan",
+  "brand": "RealLifeLore",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-3wFAMwKi3O0": {
+  "title": "Map Overlay Showing Canada's Southern Latitude",
+  "brand": "RealLifeLore",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-PWT-D61ovqI": {
+  "title": "Map Overlay Showing South America's Eastward Reach",
+  "brand": "RealLifeLore",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-xoxUO3XTcaU": {
+  "title": "Elon Musk Clip on Bombing Mars",
+  "brand": "Think School",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-7T5JPIlJ2gM": {
+  "title": "Ex-ISRO Scientist Explains Satellite Detection",
+  "brand": "Think School",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-ix-QAy7dYmw": {
+  "title": "Panelist Discusses Twelve Years of BJP Rule",
+  "brand": "Think School",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-aME1OWXP-00": {
+  "title": "Host Urges Viewers to Build With AI",
+  "brand": "Think School",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-F7-JqcLhm7c": {
+  "title": "Russia's War Pay Reshaping Its Poorest Regions",
+  "brand": "The Wall Street Journal",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-3LwJKGv_lPw": {
+  "title": "Abraham Lincoln Sailors Ashore in Thailand",
+  "brand": "The Wall Street Journal",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-VaWg8b5oN6k": {
+  "title": "Trump Merchandise Boom Turns to Bust",
+  "brand": "The Wall Street Journal",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-QOiWrD5ZIW4": {
+  "title": "A Pyramid of Twinkies and a 65-Day Shelf Life",
+  "brand": "The Wall Street Journal",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-0fV8kYoGDNM": {
+  "title": "Hand-Drawn Train Speeds Puzzle, Adding Velocities",
+  "brand": "minutephysics",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-sEQvDbyFNbo": {
+  "title": "Hand-Drawn Car Diagram of Reverse Driving",
+  "brand": "minutephysics",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-TM8JhXsPYTo": {
+  "title": "Sketch Puzzle of Cups in a Pitcher",
+  "brand": "minutephysics",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-31kyER-8dak": {
+  "title": "Hand-Drawn Cube Between Two Portals Puzzle",
+  "brand": "minutephysics",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-kxb5Wz8aL3Q": {
+  "title": "Exposed Columns in a Demolished NYC Facade",
+  "brand": "The B1M",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-tCGBxFijS98": {
+  "title": "Turbofan Blade Ring Rendered in 3D",
+  "brand": "Real Engineering",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-ZZQQzScGryY": {
+  "title": "Close-Up of P-38 Nose Guns and Landing Gear",
+  "brand": "Real Engineering",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-as9L2q9oYiE": {
+  "title": "Cutaway of Earth's Layers Showing Geothermal Heat",
+  "brand": "Real Engineering",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-B1t4Fjlomi8": {
+  "title": "RGB Versus CMY Colour Model Explained",
+  "brand": "Fireship",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-EACjoPZPYzI": {
+  "title": "Transistor Circuit Animation With Battery and Bulb",
+  "brand": "The Engineering Mindset",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-YIpMApW9Q_o": {
+  "title": "Diode Close-Up With Bold Title Card",
+  "brand": "The Engineering Mindset",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-kWQnpShd9EM": {
+  "title": "What a Resistor Is, Explained",
+  "brand": "The Engineering Mindset",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-aXcuz6fn8_w": {
+  "title": "A Timeline of Web Development Frameworks",
+  "brand": "Fireship",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-bwwF5GzFGNo": {
+  "title": "What a MOSFET Is, Explained",
+  "brand": "The Engineering Mindset",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-unQjxm7DGAk": {
+  "title": "Walking Up the Stairs Inside Big Ben",
+  "brand": "Jared Owen",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-45IUMAiWdPU": {
+  "title": "The USS Arizona and America's Entry Into WWII",
+  "brand": "Jared Owen",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-zhgsVOqG2vs": {
+  "title": "The Titanic Sinking Told in 3D",
+  "brand": "Jared Owen",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-r8WOK_m8UVI": {
+  "title": "How a Space Shuttle Mission Unfolds",
+  "brand": "Jared Owen",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-CypSEQLEBnU": {
+  "title": "Why Rome Stationed 30,000 Troops in Britain",
+  "brand": "Kings and Generals",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-JuD3WMJrP4w": {
+  "title": "The Irony Behind the British East India Company",
+  "brand": "Kings and Generals",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-VF_g9Nn7tIE": {
+  "title": "How Putin Is Helping China's Military",
+  "brand": "The Economist",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-uEyDuIKEkNY": {
+  "title": "India's Surprising Baby Bust",
+  "brand": "The Economist",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-wirKMAMC2YA": {
+  "title": "How Rome's British Legions Evolved Over Time",
+  "brand": "Kings and Generals",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-f6ATxxu1pac": {
+  "title": "Medieval Sumptuary Laws and the Black Death",
+  "brand": "Kings and Generals",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-A2nb4ITBuZM": {
+  "title": "Europe Is Unprepared for a Future War",
+  "brand": "The Economist",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-hIzX6r3IQbg": {
+  "title": "Are Teenagers Actually Getting Dumber?",
+  "brand": "The Economist",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-Zm2hTKevX_E": {
+  "title": "Why Not All Ancestors Are Genetic Relatives",
+  "brand": "MinuteEarth",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-w2X1RF_lqOE": {
+  "title": "The 1263 Bolsena Bleeding Host Story",
+  "brand": "MinuteEarth",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-RYCVihgO3g8": {
+  "title": "The Coyote Paradox in Animated Family Trees",
+  "brand": "MinuteEarth",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-tnID_YiC4T4": {
+  "title": "Vietnam's Planned High-Speed Rail Line Mapped",
+  "brand": "The B1M",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-9NdOWsk-fQQ": {
+  "title": "The 1938 Yellow River Flood Explained",
+  "brand": "Epic History",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-xmqq2IsALWE": {
+  "title": "A Proposed Supertall Tower Rendered Over a City",
+  "brand": "The B1M",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-wweQZ8FD2Jk": {
+  "title": "Egypt's Desert Pipelines for a New Nile",
+  "brand": "The B1M",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-hnGDD7unbdc": {
+  "title": "Why Growth Stops, Illustrated With Battery Icons",
+  "brand": "MinuteEarth",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-9DzRXMjIQ6g": {
+  "title": "How Napoleon's Empire Fell in Paris",
+  "brand": "Epic History",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-85XNGNu2uzk": {
+  "title": "Battle of Gaugamela Formations Mapped in Animation",
+  "brand": "Epic History",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-LgjwwlrjsoI": {
+  "title": "Xerxes Watches His Fleet Destroyed at Salamis",
+  "brand": "Epic History",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-_f0GXNp38ko": {
+  "title": "How Blink 182 Broke the Geneva Conventions",
+  "brand": "Half as Interesting",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-rEabdfDchTE": {
+  "title": "Why Blackcurrant Flavor Is Missing in the US",
+  "brand": "Half as Interesting",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-fE6TbXCJ8q4": {
+  "title": "Tracing Plastic Pollution Across the Ocean Globe",
+  "brand": "neo",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers",
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-smygOm4S9W4": {
+  "title": "Petronas Towers Height Comparison in 3D",
+  "brand": "neo",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-2zwOJdl0xSA": {
+  "title": "Why Ocean Maps Are Terrible, Sonar Explained",
+  "brand": "neo",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers",
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-8B3rvgbSqwg": {
+  "title": "The Economics of Dating in Flat Animation",
+  "brand": "Economics Explained",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers",
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-iPDQaEP8E6o": {
+  "title": "Night Lights Map of Hidden Earth Details",
+  "brand": "neo",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-RNnoalfjLMY": {
+  "title": "Pakistan Economic Crisis on the Street",
+  "brand": "Economics Explained",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-Y16Vx1IXNgQ": {
+  "title": "Why You Don't Need Willpower, Talking Head",
+  "brand": "Better Ideas",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-W5fiw1cdzGY": {
+  "title": "How Trump Dealt With China on Tariffs",
+  "brand": "Economics Explained",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-i6-E5MxRLtU": {
+  "title": "The Pain of Action, Runner Short",
+  "brand": "Better Ideas",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-vpR8piWPdKo": {
+  "title": "How a Mechanical Pencil Works Up Close",
+  "brand": "Branch Education",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-x-VfmexNHpE": {
+  "title": "How CPU Water Coolers Work in 3D",
+  "brand": "Branch Education",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-TjgqnEjs9e8": {
+  "title": "Economic Warfare, Hooded Figure Monologue",
+  "brand": "DamiLee",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-0NhbzgHltpE": {
+  "title": "Bilbo Was Kinda Bougie, Elf Talking to Camera",
+  "brand": "DamiLee",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-nIs61b2t920": {
+  "title": "Where to Live on Coruscant, Talking to Camera",
+  "brand": "DamiLee",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-VeJ8hoPGVdk": {
+  "title": "How Minas Tirith Was Built Backwards",
+  "brand": "DamiLee",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-Bez-2cvYja0": {
+  "title": "Zooming Into a CPU in 3D",
+  "brand": "Branch Education",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-_gbDFq5h9KI": {
+  "title": "How GPUs Are Printed With Light",
+  "brand": "Branch Education",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-JyZJY_iTevc": {
+  "title": "Faster Plane Designs Shown in Gold Render",
+  "brand": "Mustard",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-i2ySKZo2eQ0": {
+  "title": "Flying Aircraft Carriers Illustrated With Route Lines",
+  "brand": "Mustard",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-xtMGTMR7sH0": {
+  "title": "The Antarctic Snow Cruiser Illustrated",
+  "brand": "Mustard",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-paaNIM2-oAU": {
+  "title": "Stolen MiG-25 Landing in Japan in 3D",
+  "brand": "Mustard",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-uE9K3ZL47jQ": {
+  "title": "The World's Greatest Scam, Crypto Trailer",
+  "brand": "James Jani",
+  "category": "teasers",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-3KEi3lUXVoU": {
+  "title": "Why Australia's Target Is Not the Same Target",
+  "brand": "PolyMatter",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-dT3oYW33Wd0": {
+  "title": "How Nuclear Bomb Tests Date Whale Sharks",
+  "brand": "Real Science",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-irYD_xIV_TQ": {
+  "title": "Ant Mill: The Unsettling Ant Death Spiral",
+  "brand": "Real Science",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-06ByuQugBpU": {
+  "title": "How an Airliner APU Works",
+  "brand": "Animagraffs",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation",
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-tNLV1n2-vCM": {
+  "title": "How Airliner Brakes Work",
+  "brand": "Animagraffs",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation",
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-4sIIufPqUqY": {
+  "title": "How Thrust Reversers Slow an Airplane",
+  "brand": "Animagraffs",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation",
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-5uoJ5AmL7PQ": {
+  "title": "How Airplane Landing Gear Works",
+  "brand": "Animagraffs",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation",
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-H02LM3QyOHg": {
+  "title": "Newborn Great White Shark Filmed for First Time",
+  "brand": "Real Science",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-hVpwRNU9FEY": {
+  "title": "Ballpoint Pen Story Told in Captions",
+  "brand": "Primal Space",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-1MAAu6JBa18": {
+  "title": "The Mechanical Turk Chess Automaton Secret",
+  "brand": "Primal Space",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-hoCJ1hMHwpg": {
+  "title": "Venice's Hidden Architecture in Cutaway",
+  "brand": "Primal Space",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-Bb3hIogNaGc": {
+  "title": "MrBeast Explains the YouTube Algorithm",
+  "brand": "MagnatesMedia",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-jJ0i4JxY-tE": {
+  "title": "How a Vandal Made $200M Spray Painting an Office",
+  "brand": "How Money Works",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-lER_aNgS7s0": {
+  "title": "Do YouTubers Earn Money When Ads Are Skipped",
+  "brand": "How Money Works",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-45d4FImzs4g": {
+  "title": "Amex Card Money Loop Explained With Fees",
+  "brand": "How Money Works",
+  "category": "explainers",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-BnAQWYFggC8": {
+  "title": "Why a Bimetallic Strip Bends",
+  "brand": "The Efficient Engineer",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-yyJ4BbKSyUc": {
+  "title": "Man Earns $3,000 From a Government Program",
+  "brand": "How Money Works",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-xxO81tbylKs": {
+  "title": "Richard Branson's Airline Story Told in Clip",
+  "brand": "MagnatesMedia",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-7CZUof-MyUA": {
+  "title": "Why Europe's Infrastructure Is Melting",
+  "brand": "Aevy TV",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-q4_-y67JGCU": {
+  "title": "Be Careful Using Claude Right Now",
+  "brand": "Aevy TV",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-EEaxUpRNztk": {
+  "title": "How Indians Got Robbed, Explained by Host",
+  "brand": "Aevy TV",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-y2fM0pkTGAs": {
+  "title": "GPT-6 Astra Versus Fable 5.1 Comparison",
+  "brand": "Aevy TV",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-LVFfg4Zmx-k": {
+  "title": "Atomic Bombings of Hiroshima and Nagasaki Mapped",
+  "brand": "The Operations Room",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-jo6U429l3JM": {
+  "title": "How Discord Stores One Trillion Messages",
+  "brand": "ByteByteGo",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-UEgNCPTIGYs": {
+  "title": "Battle of Nasiriyah Convoy Animated Map",
+  "brand": "The Operations Room",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-ve8SpbSY6A0": {
+  "title": "John Basilone Assault on Iwo Jima Animated Map",
+  "brand": "The Operations Room",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-PNzhSMys6hk": {
+  "title": "Operation Iraqi Freedom Ground War Day One Map",
+  "brand": "The Operations Room",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-x8lcdDbKZto": {
+  "title": "Why Redis Runs So Fast, Diagrammed",
+  "brand": "ByteByteGo",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-551lh10g_go": {
+  "title": "Flowchart of the Big Tech Code Shipping Pipeline",
+  "brand": "ByteByteGo",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-S4tLX3kq4Ik": {
+  "title": "Netflix Tech Stack Diagram Walkthrough",
+  "brand": "ByteByteGo",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-BwNqxDaUps8": {
+  "title": "Blue Marble Photo Composite Explained",
+  "brand": "Howtown",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-NLmDrtLLyuQ": {
+  "title": "Vampire Bat Walking Inside a Glass Enclosure",
+  "brand": "Howtown",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-rc1WEQALcJo": {
+  "title": "Map Explainer on the Shadiest Town on Earth",
+  "brand": "Howtown",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-RSeWI6Ar-j0": {
+  "title": "Supercontinent Timeline Across 1.8 Billion Years",
+  "brand": "Howtown",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-FKXVs4UteSc": {
+  "title": "Magnitude Scale Explains a Zero Earthquake",
+  "brand": "xkcd's What If?",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-aMshLs0YCTQ": {
+  "title": "Ocean Depth Chart if the Oceans Were Drained",
+  "brand": "xkcd's What If?",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "yt-2p305nzcVQE": {
+  "title": "Gale Crater Map for an Oceans-to-Mars Thought Experiment",
+  "brand": "xkcd's What If?",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-TIDHee_Q5Gk": {
+  "title": "Earth Ringed by a Single Beam of Light",
+  "brand": "xkcd's What If?",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-6tcWfJwsIjs": {
+  "title": "Ringed Icy Body Shown Against a Starfield",
+  "brand": "Atlas Pro",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-aPb1ocLZKug": {
+  "title": "Island Fox Close-Up With Title Card",
+  "brand": "Atlas Pro",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-pZltfqH9Oe4": {
+  "title": "Presenter Debunks a Climate Change Misconception",
+  "brand": "Atlas Pro",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-EuSFGZLcs_k": {
+  "title": "Presenter Asks Whether Westarctica Is a Country",
+  "brand": "Atlas Pro",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-4nR718ryFnQ": {
+  "title": "Starship Route to Mars Animated Explainer",
+  "brand": "Newsthink",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-Lr63Vr9IJ5o": {
+  "title": "Battle of Yarmuk Animated Battle Map",
+  "brand": "HistoryMarche",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-DeGH_tap8nA": {
+  "title": "Battle of Chaeronea Strategy Map Animation",
+  "brand": "HistoryMarche",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-uY-Iu-LJk1I": {
+  "title": "Hannibal's Ambush at Trebia Map Animation",
+  "brand": "HistoryMarche",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-mjeA6WrrxHM": {
+  "title": "Double-Slit Experiment Explained Animated",
+  "brand": "Newsthink",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-jeEplQe7LNM": {
+  "title": "Steve Jobs and the iPhone Reveal Explained",
+  "brand": "Newsthink",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-duMReTnOR_0": {
+  "title": "Elon Musk's Idiot Index Explainer",
+  "brand": "Newsthink",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-HqoAw_yfDHc": {
+  "title": "Visigothic Spain Map Animation of the Muslim Conquest",
+  "brand": "HistoryMarche",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-Ji2nmkG7WOE": {
+  "title": "Russia-Ukraine War Animated Map Explainer",
+  "brand": "Geo History",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-s7gaihW_jQk": {
+  "title": "Founder Pivots AI Startup to D2C Brand",
+  "brand": "Backstage with Millionaires",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-lvOfkXUTxUY": {
+  "title": "Arattai's Rise and Fall Explained",
+  "brand": "Arattai",
+  "category": "talking-head",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-1awRt_RBr_4": {
+  "title": "Lenovo Pro All-in-One Solution for SMBs",
+  "brand": "Lenovo Pro",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-RHgwL5_3BUQ": {
+  "title": "Dreamspan Mattress Priced at 2.5 Lakh Rupees",
+  "brand": "Dreamspan",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-QAgWSrBE9wI": {
+  "title": "Tiny Charger Compared With Standard Adapters",
+  "brand": "TechAltar",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-cfTF3tsPleo": {
+  "title": "Anime-Themed Phone Designs Shown in Short",
+  "brand": "TechAltar",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "yt-8uddZrJi9vQ": {
+  "title": "E-Ink Android Device Calculator Demo",
+  "brand": "TechAltar",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-RJ9FpQtO084": {
+  "title": "Saranyu, Mother of Yama, Animated Myth",
+  "brand": "India in Pixels by Ashris",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-JB8OOUeZ3ps": {
+  "title": "Mahabharata Opening Story Told in Animation",
+  "brand": "India in Pixels by Ashris",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-m3lERqecpyc": {
+  "title": "Apala, the Girl Who Bargained With Indra",
+  "brand": "India in Pixels by Ashris",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-1EGyyCzwnMc": {
+  "title": "Four Signs You Handle Money Well",
+  "brand": "Zerodha",
+  "category": "talking-head",
+  "industry": "fintech",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-mhuBS3CAiiQ": {
+  "title": "Three Mutual Fund Myths About SIPs Debunked",
+  "brand": "Zerodha",
+  "category": "talking-head",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-guMsdo1013Y": {
+  "title": "Is FD Better Than Equity in a Crash",
+  "brand": "Zerodha",
+  "category": "talking-head",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-Xbx5s-_1z6U": {
+  "title": "Pakistan's Unravelling Economy Explained",
+  "brand": "Money & Macro",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-UrzUVrxPCtQ": {
+  "title": "South Africa's State of Disaster Explained",
+  "brand": "Money & Macro",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-GORGXrtmdpU": {
+  "title": "Egypt's Currency Crisis Explained",
+  "brand": "Money & Macro",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-VsIZF_mcMWU": {
+  "title": "Sarma, the Loyal Dog of Indra",
+  "brand": "India in Pixels by Ashris",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-z4taV4TemuA": {
+  "title": "Why Ctrl-C Terminates Running Programs",
+  "brand": "Core Dumped",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-Hz8Qoq3ed4Q": {
+  "title": "Why Cartoons Were Obsessed With ACME",
+  "brand": "Phil Edwards",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-oX143VQ1p10": {
+  "title": "Why Composition Books Have Marbled Covers",
+  "brand": "Phil Edwards",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-v559owV_SHA": {
+  "title": "Why Wendy's Built Sun Rooms in the 1980s",
+  "brand": "Phil Edwards",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-yo7liyfR1dA": {
+  "title": "Traveling 2,400 Miles to See an Escalator",
+  "brand": "Phil Edwards",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-mWUjGaduj4o": {
+  "title": "Building a Chromatic Aberration Shader Tutorial",
+  "brand": "Acerola",
+  "category": "interactive-3d",
+  "industry": "developer-tools",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-kxHs3gSAdeo": {
+  "title": "What Shell Texturing Is, Visualized in 3D",
+  "brand": "Acerola",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-wsRtC9zuADM": {
+  "title": "Countries Sending the Most Foreign Tourists to India",
+  "brand": "Zero1 Hindi by Zerodha",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "medium"
+ },
+ "yt-glr-0t9K92A": {
+  "title": "Rocket Pods Firing from an Aircraft Side",
+  "brand": "Real Engineering",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-LKqKq2KsfUc": {
+  "title": "Praying Mantis Eyes Explained Close Up",
+  "brand": "Real Science",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "yt-ammQ5a9ZZZg": {
+  "title": "How Many Billionaires Exist, Explained",
+  "brand": "MagnatesMedia",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-nb1DzwlTDMI": {
+  "title": "Untitled YouTube Short",
+  "brand": "",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1679886591052120064": {
+  "title": "Pinterest Ken Pin Shown as a Save Card",
+  "brand": "Pinterest",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1694380289047298374": {
+  "title": "EigenWorlds NFT Launch in a Block City",
+  "brand": "EigenWorlds",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1778042395508052010": {
+  "title": "Telegram Links to Chat Feature Walkthrough",
+  "brand": "Telegram",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1671950024337489943": {
+  "title": "Zillow Rentals Brand Campaign in a 3D City",
+  "brand": "Zillow Rentals",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1828448998207766607": {
+  "title": "Substack Originals Teaser on Orange Polaroid",
+  "brand": "Substack",
+  "category": "teasers",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1615050585782292481": {
+  "title": "Chime Apotheke Manifest Money Candle Drop",
+  "brand": "Chime",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1631772948930363392": {
+  "title": "Adobe Metaverse Experience Reveal in Light Lines",
+  "brand": "Adobe",
+  "category": "interactive-3d",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1643223053399216128": {
+  "title": "Cohere Brand Launch Logo with 3D Blobs",
+  "brand": "Cohere",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1684938134146994176": {
+  "title": "Intrinsic Robotics AI Wordmark over Pink Waves",
+  "brand": "Intrinsic",
+  "category": "motion",
+  "industry": "robotics",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1701613397497049150": {
+  "title": "Loom AI Removes Silences From a Transcript",
+  "brand": "Loom",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1706692414537138376": {
+  "title": "Animade Moves for LG and Wolff Olins",
+  "brand": "Animade",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1719036767540764936": {
+  "title": "Calm Sleep Ad: Are You Tossing and Turning",
+  "brand": "Calm",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1732048011239547156": {
+  "title": "Handheld iPhone MagSafe Shot in a Store",
+  "brand": "Opal",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1743294314879312053": {
+  "title": "TrustedSec Hack the Future Brand Launch",
+  "brand": "TrustedSec",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1754914566973042717": {
+  "title": "Paper Cut-Out Boat Stop-Motion Phone Ad",
+  "brand": "light",
+  "category": "motion",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1757239242168963352": {
+  "title": "DoorDash All-the-Ads Receipt Campaign Spot",
+  "brand": "DoorDash",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1765103942642639343": {
+  "title": "Chime Deals Launch Announcement Card",
+  "brand": "Chime",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1775145690257104997": {
+  "title": "Rotato Device Grid Layouts Preview",
+  "brand": "Rotato",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1786420771780165687": {
+  "title": "Affinity Publisher 2 Beta Dock Icon Tour",
+  "brand": "Affinity",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1795774909957669056": {
+  "title": "LuxAlgo Brand Refresh Logo Reveal in Space",
+  "brand": "LuxAlgo",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1797652108788850841": {
+  "title": "Snapchat Ad: Friends Run Through the Fog",
+  "brand": "Snapchat",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1816505379200901497": {
+  "title": "Udio v1.5 Launch with Geometric Logo Reveal",
+  "brand": "Udio",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "1818704001455866173": {
+  "title": "Chime Overdraft Stat Story on a Lock Screen",
+  "brand": "Chime",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1828464491677524311": {
+  "title": "Cerebras Inference Makes AI Instant Kinetic Text",
+  "brand": "Cerebras",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1835710236599967973": {
+  "title": "Venmo Groups Cake Ad Party Trick",
+  "brand": "Venmo",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1838219797747605740": {
+  "title": "Perion Logo Rebrand Before and After",
+  "brand": "Perion",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "before-after",
+   "logo-reveal"
+  ],
+  "confidence": "high"
+ },
+ "1890092248609747064": {
+  "title": "Midjourney Interface Redesign Case Study Screens",
+  "brand": "Midjourney",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1897341541833728186": {
+  "title": "Ray2 Photorealism Launch Clip in FLORA",
+  "brand": "Ray2",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1897724935793262743": {
+  "title": "Character.ai Announcement Stage in a Mall",
+  "brand": "Character.ai",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1907798978868998258": {
+  "title": "Kaiber In-Canvas Image Editing Kinetic Text",
+  "brand": "Kaiber",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1927782842248917056": {
+  "title": "Kapwing AI Video Translation Feature Announcement",
+  "brand": "Kapwing",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1938199655994864052": {
+  "title": "Sketch Glass Update Over a Painted Figure",
+  "brand": "Sketch",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1952759909683999028": {
+  "title": "JetBrains Kineto Launch with Gradient Blob",
+  "brand": "JetBrains Kineto",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1958153556575613274": {
+  "title": "Sketch Glass Material on a Poppy",
+  "brand": "Sketch",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1965475412911202346": {
+  "title": "Vapi Voice AI Car Negotiation Challenge in SF",
+  "brand": "Vapi",
+  "category": "film-music",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1971256897564180518": {
+  "title": "Venmo Gold Suit Campus Mastercard Ad",
+  "brand": "Venmo",
+  "category": "film-music",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1978453700264996981": {
+  "title": "Plaid LendScore Talking-Head Announcement",
+  "brand": "Plaid",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1981415592562241813": {
+  "title": "How Plaid Connects Banks to Apps",
+  "brand": "Plaid",
+  "category": "explainers",
+  "industry": "fintech",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1986411757397545007": {
+  "title": "Arcads AI Video Upscale Walkthrough",
+  "brand": "arcads AI",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1995509284717924381": {
+  "title": "Spotify 2025 Wrapped Pin Teaser",
+  "brand": "Spotify",
+  "category": "teasers",
+  "industry": "app",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "1996899562821505194": {
+  "title": "Procreate Dreams 2 Teaser on a Tablet",
+  "brand": "Procreate",
+  "category": "teasers",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2042335627862032754": {
+  "title": "Shopify AI Toolkit Agent Terminal Demo",
+  "brand": "Shopify",
+  "category": "product-demos",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2050278056439558490": {
+  "title": "Kaiber Musician Feature Split-Screen Launch",
+  "brand": "Kaiber",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2109200602760880470": {
+  "title": "HabitKit App Store Banner Concept Animation",
+  "brand": "HabitKit",
+  "category": "motion",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2110595174812483625": {
+  "title": "Panols App Store Banner Search Reveal",
+  "brand": "Panols",
+  "category": "motion",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2115037480902692926": {
+  "title": "Dayrise App Store Header Video Update",
+  "brand": "Dayrise",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2115541936551706842": {
+  "title": "Makan Food Diary App Store Header Video",
+  "brand": "Makan",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2116174934460526795": {
+  "title": "Modus ProCam App Store Header Update",
+  "brand": "Modus ProCam",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2116963664469393435": {
+  "title": "MARK Student Attendance App Header Demo",
+  "brand": "MARK",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2117083153231974713": {
+  "title": "Bake Book App Store Header With Pastries",
+  "brand": "Bake Book",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2117448342947209712": {
+  "title": "Tider Photo Cleaner App Store Header Video",
+  "brand": "Tider Photo Cleaner",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2113361621728801180": {
+  "title": "Naturalis Plant ID Animated App Store Header",
+  "brand": "Naturalis",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2113577169347596599": {
+  "title": "Pico Cam Dynamic Island App Store Header",
+  "brand": "pico cam",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2114420085754310987": {
+  "title": "Cubefront Offline 5v5 Shooter App Store Showcase",
+  "brand": "Cubefront",
+  "category": "interactive-3d",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2116463437941518337": {
+  "title": "Lunera App Store Search Result and Header Demo",
+  "brand": "Lunera",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "app-store"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2060028328783081505": {
+  "title": "Cyera Living Brand Identity in 3D",
+  "brand": "Cyera",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2061802204852310295": {
+  "title": "Ableton Live Extensions SDK Announcement Film",
+  "brand": "Ableton Live",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2064394146916229443": {
+  "title": "Claude Fable 5 Launch Built From Butterflies",
+  "brand": "Claude",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2069000714152472790": {
+  "title": "Insighthub 3D Arrow Logo Motion in After Effects",
+  "brand": "Insighthub",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2085017987514307060": {
+  "title": "Poolside Passes 10 Trillion Tokens Served",
+  "brand": "Poolside",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2085368413145247841": {
+  "title": "Adobe Plugin Launch for ChatGPT",
+  "brand": "Adobe",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2087500941893226661": {
+  "title": "Presenter Pitches Make's Conversation-to-App Builder",
+  "brand": "Make",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2088672818636497108": {
+  "title": "Bun Dedupe Feature Announcement With Mascot",
+  "brand": "Bun",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2094838564110418183": {
+  "title": "Terminal Command Spins Up a Shopify Store",
+  "brand": "Shopify",
+  "category": "product-demos",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2104883596167147664": {
+  "title": "Muse Shopify Connector Launch in Chat",
+  "brand": "Muse",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2107136655177990528": {
+  "title": "Microsoft AI Copilot Logo Brand Film",
+  "brand": "Microsoft AI",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2108226178146263268": {
+  "title": "Shopify and Grok Connector Logo Lockup",
+  "brand": "Grok",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2109615524296495407": {
+  "title": "Binance AI Market Noise Street Ad Film",
+  "brand": "Binance AI",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "2110409692786684058": {
+  "title": "Tuyo Banking Rebuild Announcement Film",
+  "brand": "Tuyo",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2115096159068856668": {
+  "title": "Prada Drawing Animated Film in Night Scene",
+  "brand": "Prada",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2115127636380839961": {
+  "title": "Content Studio Open-Source Launch Announcement",
+  "brand": "Content Studio",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2115791267498201331": {
+  "title": "Breaking Down the Sol Launch Video",
+  "brand": "Sol",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2117989075244466401": {
+  "title": "Tinycharts Skill: 28 Illustrated Chart Types",
+  "brand": "Tinycharts",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "2080699495453528290": {
+  "title": "Claude Opus 5 Model Launch Film",
+  "brand": "Claude",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2086870882203660380": {
+  "title": "Claude for Marketing Launch Chat Screen",
+  "brand": "Claude",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2100223565421240740": {
+  "title": "Man Steps Out of SUV in Binance Ad",
+  "brand": "Binance",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2100221508542976303": {
+  "title": "Uniswap Goes Live on Arc",
+  "brand": "Uniswap",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2088203990924398975": {
+  "title": "Dior Animated Film: The Story of A Miss",
+  "brand": "Dior",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2072434657120129490": {
+  "title": "Introducing Live Studio on a Laptop",
+  "brand": "X",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2072983696261468201": {
+  "title": "Phone (4b) Store Launch Dot-Grid Teaser",
+  "brand": "Nothing",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2074629572989972488": {
+  "title": "Galaxy Unpacked Ticket Teaser, July 2026",
+  "brand": "Samsung",
+  "category": "teasers",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2080588480359301254": {
+  "title": "Tyla x Tangem A*POP Limited Drop",
+  "brand": "Tangem",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2082526572901171437": {
+  "title": "Bybit Card Pays for an Airport Sandwich",
+  "brand": "Bybit",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2089354629003767908": {
+  "title": "McCafé Red Bull Dragonberry Energizer Reveal",
+  "brand": "McDonald's",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2054924283013476571": {
+  "title": "Canva Integrated Into Claude Announcement",
+  "brand": "Canva",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2072683829374894095": {
+  "title": "Happy Meal Launches Into a 3D Space Universe",
+  "brand": "McDonald's",
+  "category": "launch",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2080578736315932841": {
+  "title": "Louis Vuitton Courrier Trunk Line-Art Reveal",
+  "brand": "Louis Vuitton",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2080937851110224243": {
+  "title": "Louis Vuitton Secrétaire Trunk Line-Art Film",
+  "brand": "Louis Vuitton",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2046672906999210277": {
+  "title": "Pera Wallet Shared Accounts Feature Launch",
+  "brand": "Pera Wallet",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2051299018186133722": {
+  "title": "Ondo Tokenized STRC Goes Live",
+  "brand": "Ondo Finance",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2056419827976450080": {
+  "title": "CapCut Director Mode Cinematic Launch Film",
+  "brand": "CapCut",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2057178134542512476": {
+  "title": "Airbnb 2026 Summer Release Aerial Launch",
+  "brand": "Airbnb",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2059635740099711155": {
+  "title": "Xiaomi Violet Phone Feature Reveal Film",
+  "brand": "Xiaomi",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2061087934367846777": {
+  "title": "Classic Nike Football Films Rebuilt in Bricks",
+  "brand": "Nike Football",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2019840434965737765": {
+  "title": "Geist Pixel Open-Source Font Launch",
+  "brand": "Vercel",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2024154379838705920": {
+  "title": "Lyria 3 Music Generation Model Launch",
+  "brand": "Google",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2025940921679069385": {
+  "title": "Mickey Racing Teaser for Gentle Monster Collection",
+  "brand": "Gentle Monster",
+  "category": "teasers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2026723411905614292": {
+  "title": "Flow State One-Prompt Creative Launch",
+  "brand": "Leonardo.Ai",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2025149885482234250": {
+  "title": "Burberry Winter 2026 Night Flight Animation",
+  "brand": "Burberry",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2114798387249717600": {
+  "title": "Faceless Studio Page of Free YouTube Tools",
+  "brand": "Dumble",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2115917574806392856": {
+  "title": "Sleepless Night Phone Scene Animation",
+  "brand": "Theo",
+  "category": "film-music",
+  "industry": "",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2116850796058890252": {
+  "title": "Blocky 3D Character Sighs at a Prompt",
+  "brand": "Theo",
+  "category": "film-music",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2117030430507401326": {
+  "title": "Ten Open-Source Repos for a 2.5D Animation Studio",
+  "brand": "Dumble",
+  "category": "explainers",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2117661702615388444": {
+  "title": "Claude Mobile Code Mode Prompt Demo",
+  "brand": "KRUX",
+  "category": "product-demos",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2119023461267833047": {
+  "title": "Hyperframes Skill Card for Video Editing",
+  "brand": "Dumble",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2119456820758524021": {
+  "title": "Twelve Claude Video Skills Card Roundup",
+  "brand": "Dumble",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2119793194435027220": {
+  "title": "Twenty Claude Skills for a Motion Studio",
+  "brand": "Dumble",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2120197632500887856": {
+  "title": "Anthropic Skills Repo Card Roundup",
+  "brand": "Dumble",
+  "category": "explainers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "yt-WKtQ2j1I1Q0": {
+  "title": "Starship Rocket Through Ten Thousand Years of Art",
+  "brand": "The Animotion Engine",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2122440228346405272": {
+  "title": "Deer Antler Scene Shot on Osmo Nano",
+  "brand": "DJI",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122389583778193560": {
+  "title": "Discord Logo Card for Vice City Theme",
+  "brand": "Discord",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122778725548716082": {
+  "title": "Glitched Portrait Message on Sovereignty",
+  "brand": "Nous Research",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2123078631018688823": {
+  "title": "Two Racing Drivers on a Couch",
+  "brand": "Robinhood",
+  "category": "film-music",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123135537087181191": {
+  "title": "Nous Portal Qwen4-Max Launch Card",
+  "brand": "Nous Research",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2123112599105446055": {
+  "title": "First Trade of an IPO as a Live Chart",
+  "brand": "Robinhood",
+  "category": "explainers",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "2122520595577569675": {
+  "title": "Ski Ridgeline POV Shot on Insta360 X5",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123850734919991671": {
+  "title": "Spotify Dirty South Classics in GTA VI",
+  "brand": "Spotify",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123498740673835063": {
+  "title": "Tokenized Anthropic Stock Live on Base",
+  "brand": "Base",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "medium"
+ },
+ "2123492356750192971": {
+  "title": "ANTx Tokenized Stock Launch Card on Monad",
+  "brand": "Monad",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123454091837989213": {
+  "title": "Headphone Listener in a Vice City Scene",
+  "brand": "Nothing",
+  "category": "teasers",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123866575174250922": {
+  "title": "How a WhatsApp Hack Became OpenClaw",
+  "brand": "GitHub",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123867726435500540": {
+  "title": "Podcast Guest on Latin Trap and Genre",
+  "brand": "Spotify",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124165666110685406": {
+  "title": "The Body Cast Shares Embarrassing Music Stories",
+  "brand": "Spotify",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124080393116647795": {
+  "title": "Boxing Ring Skit Asks So You're Solana",
+  "brand": "Solana",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124501905397436928": {
+  "title": "Baby Monster Discuss Stage Preparation",
+  "brand": "Spotify",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124971445713563903": {
+  "title": "Duolingo Owl Pokémon Dance Music Ad",
+  "brand": "Duolingo",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124849041611829749": {
+  "title": "CapCut World London Three Days to Go",
+  "brand": "CapCut",
+  "category": "teasers",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2124945850531037556": {
+  "title": "Discounted Frontier Model Access on Nous Portal",
+  "brand": "Nous Research",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2124984283328831648": {
+  "title": "Coinbase POV Skit on Posting About Nvidia",
+  "brand": "Coinbase",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124988033720090698": {
+  "title": "Topaz Labs Wonder 4 Model Release Demo",
+  "brand": "Topaz Labs",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2124975213867671783": {
+  "title": "Table Tennis Rally Shot on Osmo Nano",
+  "brand": "DJI",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124804416259653985": {
+  "title": "Netflix Engineer on Java Coding Agents",
+  "brand": "JetBrains",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2125023725347344794": {
+  "title": "Deepseek V4.1 Flash Discount on Nous Portal",
+  "brand": "Nous Research",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2125228574143631647": {
+  "title": "Deel Card Launch with Glowing Logo",
+  "brand": "Deel",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2125545255575384424": {
+  "title": "MetaMask Card Expands to Asia",
+  "brand": "MetaMask",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2125616057788637364": {
+  "title": "Letter A Evolution Over 3,800 Years",
+  "brand": "Claude",
+  "category": "explainers",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type",
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125591355401609527": {
+  "title": "F1 Start Lights Frame Solana Speed",
+  "brand": "Solana",
+  "category": "motion",
+  "industry": "crypto",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2125590327189021093": {
+  "title": "Nothing Hardware Reveal for AI Vision",
+  "brand": "Nothing",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2125639205091242177": {
+  "title": "Dog Snacking on Watermelon in 4K",
+  "brand": "Instagram",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123489991045386609": {
+  "title": "STASIS Cognitive Tracking Glasses Demo",
+  "brand": "STASIS",
+  "category": "product-demos",
+  "industry": "yc",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123151155765371050": {
+  "title": "Unlayer Turns Claude Into an Email Builder",
+  "brand": "Unlayer",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2122411675412463689": {
+  "title": "Hy4 Flash Free on Nous Portal",
+  "brand": "Nous Research",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2122715198733840412": {
+  "title": "Robinhood Social Launches in the US",
+  "brand": "Robinhood",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2123345088822804745": {
+  "title": "Solana Nasdaq Day One Teaser",
+  "brand": "Solana",
+  "category": "teasers",
+  "industry": "crypto",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123310305748926694": {
+  "title": "Breakpoint Main Stage Event Recap",
+  "brand": "Solana",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123253013141987522": {
+  "title": "Falling Code Grid Behind a GPU Token Stat",
+  "brand": "OpenCode",
+  "category": "motion",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123432821679128813": {
+  "title": "Hand Holding Coinbase Card With Hex Dump",
+  "brand": "Coinbase",
+  "category": "product-demos",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122403590736089299": {
+  "title": "Starship Rocket on Pad Shot on GoPro",
+  "brand": "GoPro",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122555333529006428": {
+  "title": "Man Says Remittance Fees Are Shockingly High",
+  "brand": "Aptos",
+  "category": "talking-head",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122625373871452577": {
+  "title": "Metro Shot Tutorial Using a Handheld Camera",
+  "brand": "DJI",
+  "category": "explainers",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2122742141067956234": {
+  "title": "Card Terminal Showing Tap Payment of $59.70",
+  "brand": "Cash App",
+  "category": "product-demos",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2123061258131800481": {
+  "title": "Mountain Biker Rides Cliff Edge in 360 POV",
+  "brand": "GoPro",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123108395129487836": {
+  "title": "Shopify Supply Merch Store Shown in Grid",
+  "brand": "Shopify",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2123056866229895668": {
+  "title": "Blue Planet Horizon Glow Motion Piece",
+  "brand": "Things",
+  "category": "motion",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2123021503138505100": {
+  "title": "Cloudflare Stencil Spray-Painted on San Francisco Street",
+  "brand": "Cloudflare",
+  "category": "film-music",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123108759538937862": {
+  "title": "Retro Game Start Screen Chooses Cashback Character",
+  "brand": "Chime",
+  "category": "film-music",
+  "industry": "fintech",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123453114602996103": {
+  "title": "Robinhood Social Launch Film With Feed Overlay",
+  "brand": "Robinhood",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2123529293074465236": {
+  "title": "Dependabot Reachability Explained by Host and UI",
+  "brand": "GitHub",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123453497144168762": {
+  "title": "Elevator Pitch Founder Introduces Himself",
+  "brand": "Base",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123779448193355838": {
+  "title": "Samoyed Dog Chases Skier Down Snowy Slope",
+  "brand": "GoPro",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123807874950299972": {
+  "title": "Ableton Live 13 Step Sequencer Conversion Demo",
+  "brand": "Ableton Live",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2123794593007177813": {
+  "title": "Introducing Uber Dunes With SUV in Desert",
+  "brand": "Uber",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2123813946498875484": {
+  "title": "Silhouette of Man in Blue Light for Robinhood Social",
+  "brand": "Robinhood",
+  "category": "launch",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2123178847525056661": {
+  "title": "Slack Agent Tasks Scheduled Prompts Walkthrough",
+  "brand": "Slack",
+  "category": "product-demos",
+  "industry": "saas",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123221719825404278": {
+  "title": "Thirty-Second Elevator Pitch With Renn Finance",
+  "brand": "Base",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123206368698249706": {
+  "title": "Elevator Pitch Asks Founder What They Do",
+  "brand": "Base",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123237574290350230": {
+  "title": "Elevator Pitch Ride With Mercatus Founder",
+  "brand": "Base",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123387146497355864": {
+  "title": "Two Founders Elevator Pitch for Greek.fi",
+  "brand": "Base",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123458630850670972": {
+  "title": "ANT Stock Card Now Trading on Backpack",
+  "brand": "Backpack",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2123853396625195504": {
+  "title": "Phone Voice Visualizer Demo With Real-Time Chat",
+  "brand": "Expo",
+  "category": "product-demos",
+  "industry": "developer-tools",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123740003956129815": {
+  "title": "DJI Mic Lets You Hear Whales at Home",
+  "brand": "DJI",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123764856914681861": {
+  "title": "Raycast Emoji Search on iOS Keyboard",
+  "brand": "Raycast",
+  "category": "product-demos",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2124229920691753097": {
+  "title": "GitHub Universe Commit to the Answer Quiz",
+  "brand": "GitHub",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2124230539544871333": {
+  "title": "Seedance 2.5 Free Weekend on fal",
+  "brand": "fal",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124438135715013073": {
+  "title": "Osmo Action 6 Waterproof Adrenaline Clip",
+  "brand": "DJI",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124867386864025659": {
+  "title": "GoPro Skier Spine Ripping POV",
+  "brand": "GoPro",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124944150369825102": {
+  "title": "Base Batches 004 Demo Day in New York",
+  "brand": "Base",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125263528084885603": {
+  "title": "Kylie Kelce Joins Jess Sims on Peloton",
+  "brand": "Peloton",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2125288002129645838": {
+  "title": "Topaz Wonder 4 Six-Times Upscale Showcase",
+  "brand": "Topaz Labs",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2125519074092368125": {
+  "title": "Motorcycle Rig Shot with DJI Gear",
+  "brand": "DJI",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125641811767001569": {
+  "title": "Coinbase Fresh Tyres Scented Candle Reveal",
+  "brand": "Coinbase",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2122400677842522579": {
+  "title": "VEED OpenEdit Recreates a Complex Edit",
+  "brand": "VEED",
+  "category": "product-demos",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122423262378442957": {
+  "title": "Docker Attendees React on Camera",
+  "brand": "Docker",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124528772284084435": {
+  "title": "Uniswap After-Hours Stock Price Chart",
+  "brand": "Uniswap",
+  "category": "explainers",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "medium"
+ },
+ "2124912188200570886": {
+  "title": "Procreate Pocket 5 Feature Announcement",
+  "brand": "Procreate",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124875898356662675": {
+  "title": "Slack Care Plan Record Interface Demo",
+  "brand": "Slack",
+  "category": "product-demos",
+  "industry": "saas",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125131374810054979": {
+  "title": "Guillaume Poupard on Trust and Security",
+  "brand": "Ledger",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2122428305777279216": {
+  "title": "Bolt Builders Week Tip: One Page, One Job",
+  "brand": "bolt.new",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2122766662365860027": {
+  "title": "Expo App Awards Nominees Announcement",
+  "brand": "Expo",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2122726287051457007": {
+  "title": "Rive Next-Gen Login Screens Robot Demo",
+  "brand": "Rive",
+  "category": "product-demos",
+  "industry": "developer-tools",
+  "styles": [
+   "3d-animation",
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122764290058760596": {
+  "title": "Bolt Tip on Reducing AI Token Use",
+  "brand": "bolt.new",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2122703807620489338": {
+  "title": "Insta360 Luna Ultra Rainy Street Clip",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2122675118086218000": {
+  "title": "Vidu Q4 Waterslide Dream Preview",
+  "brand": "Vidu AI",
+  "category": "film-music",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122746196402082163": {
+  "title": "Privy Granular MFA Launch Announcement",
+  "brand": "Privy",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2122791783360868524": {
+  "title": "Building a Whiteboard App with tldraw",
+  "brand": "tldraw",
+  "category": "product-demos",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122751073542701359": {
+  "title": "Blurred Commuters Motion Study for Data Partnerships",
+  "brand": "emet",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122584405667729642": {
+  "title": "Ladder Guest Pass QR Code Share Animation",
+  "brand": "Ladder",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2122545142876037146": {
+  "title": "Shenzhen Night Aerial Shot on DJI Inspire 3",
+  "brand": "DJI",
+  "category": "motion",
+  "industry": "hardware",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123053617641037833": {
+  "title": "Hollywood Filmmakers Question 360 Cameras on Set",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123068713838796944": {
+  "title": "Dirt Bike POV Rushing Home to Play GTA 6",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2122875438116790748": {
+  "title": "Sand Skiing at Sunset Captured in 360",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123171012665561513": {
+  "title": "Drone View of a Geese Flock Shot on Mavic 3 Pro",
+  "brand": "DJI",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123148028697510016": {
+  "title": "Docker Sandboxes Explained Over Code Overlays",
+  "brand": "Docker",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123099728497783121": {
+  "title": "Expo Services App Launches on Foldable Phone",
+  "brand": "Expo",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [
+   "3d-animation",
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123385906677547348": {
+  "title": "Weekly AI News PDF Workflow Built in n8n",
+  "brand": "n8n",
+  "category": "product-demos",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123431241126916305": {
+  "title": "F1 Driver Heart Rate Shown as Holographic HUD",
+  "brand": "WHOOP",
+  "category": "motion",
+  "industry": "hardware",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "2123468647653900404": {
+  "title": "Who Is Responsible for Agent-Written Code",
+  "brand": "JetBrains",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123167417006252037": {
+  "title": "Guessing a Substack Writer's Topic With Jane Herman",
+  "brand": "Substack",
+  "category": "talking-head",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123176787580727570": {
+  "title": "Panel Speaker on Women Building AI",
+  "brand": "Genspark",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123088482017182170": {
+  "title": "Dark Pixel Grid Teaser for Hume AI",
+  "brand": "Hume AI",
+  "category": "teasers",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2123431272194154999": {
+  "title": "Holiday GoPro Discount Ad With Otter POV",
+  "brand": "GoPro",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123234302683238865": {
+  "title": "Paraglider Football Juggle Captured in 360",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123453812690002107": {
+  "title": "Superhuman Go AI Launch With Floating App Icons",
+  "brand": "Superhuman",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123445000876790234": {
+  "title": "Ableton Push Controls Walkthrough for Live 13",
+  "brand": "Ableton",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2123475533086556540": {
+  "title": "WorkOS and PlanetScale Announce Combined Company",
+  "brand": "PlanetScale",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123500013800333404": {
+  "title": "Why Products Now Need Animated Mascots",
+  "brand": "Rive",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123833130536620278": {
+  "title": "Runner's Comeback Story Ending at 15th Race",
+  "brand": "Peloton",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123887048176153073": {
+  "title": "Ski Jumper's Point-of-View Shot on Osmo 360",
+  "brand": "DJI",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123823489614234027": {
+  "title": "Tokens Burned Exploring a Codebase",
+  "brand": "JetBrains",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123800306446217625": {
+  "title": "Peloton Member Noah Rees Running Story",
+  "brand": "Peloton",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123501636077093353": {
+  "title": "VapiCon 2026 Speaker Clip Logo Card",
+  "brand": "Vapi",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2123482790075547813": {
+  "title": "Audio Decisions API Dot Grid Visualization",
+  "brand": "Hume AI",
+  "category": "motion",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "low"
+ },
+ "2123827243319189841": {
+  "title": "Zoom Virtual Agent CSAT 80 Percent Stat Card",
+  "brand": "Zoom",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "medium"
+ },
+ "2123869351648354573": {
+  "title": "Guessing What Substack Writers Write About",
+  "brand": "Substack",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123891158292291654": {
+  "title": "Bland Product Team Member Introduces Himself",
+  "brand": "Bland",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123869834811506804": {
+  "title": "CapCut Design Studio Launch Backpack Campaign",
+  "brand": "CapCut Design Studio",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123606991214137679": {
+  "title": "Insta360 X6 Mounted on a Bike Pole",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123786944400474592": {
+  "title": "Luna Ultra Shot and Setup Wedding Skit",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123842073891659983": {
+  "title": "Voyager Probe Milestones as Interactive 3D Scene",
+  "brand": "Rive",
+  "category": "interactive-3d",
+  "industry": "developer-tools",
+  "styles": [
+   "3d-animation",
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123866949696241897": {
+  "title": "Sunday Fizz Peach Can Stop-Motion Ice Ad",
+  "brand": "Sunday Fizz",
+  "category": "motion",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123849332239815134": {
+  "title": "Plaid Founders on Why You Cannot Vibe Code a Bank",
+  "brand": "Plaid",
+  "category": "talking-head",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124254534692114748": {
+  "title": "Osmo Mobile 8P Car Shot and Behind the Scenes",
+  "brand": "DJI",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "before-after"
+  ],
+  "confidence": "medium"
+ },
+ "2124173516622938386": {
+  "title": "DJI Inter BEE 2026 Expo Hall Walkthrough",
+  "brand": "DJI",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124520330123165899": {
+  "title": "Surfer Wave POV Clip Shot on GoPro",
+  "brand": "GoPro",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124981490765418712": {
+  "title": "Webflow Native Popovers Feature Announcement",
+  "brand": "Webflow",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2125252418112012299": {
+  "title": "Abstract Arc Lines Announce Optimism Japan MOU",
+  "brand": "Optimism",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2124120644115689742": {
+  "title": "Insta360 Luna Pro Leica Natural Filter Demo",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123968893224202261": {
+  "title": "Insta360 Flow Fall Walk Black Friday Promo",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124150590812914017": {
+  "title": "Cliff Jump Captured in 360 Shot",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124510462033158291": {
+  "title": "Luna Ultra Airport Shot and Setup Breakdown",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124548888434511907": {
+  "title": "Qwen3 TTS Reads One Line Three Ways",
+  "brand": "Together AI",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2124328513024975298": {
+  "title": "Insta360 Times Square Heist Stunt Look Back",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124966794804748436": {
+  "title": "Virtual Pet Interactive Demo Built in Rive",
+  "brand": "Rive",
+  "category": "interactive-3d",
+  "industry": "developer-tools",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2124953710329462917": {
+  "title": "bolt.new Builders Week Challenge Talking Card",
+  "brand": "bolt.new",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2124877883378196527": {
+  "title": "Insta360 X6 Night Palm Tree Showcase",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124882237929795813": {
+  "title": "Black Friday Signs Lead to Zoom Discount",
+  "brand": "Zoom",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124932429190230469": {
+  "title": "Club Kid Cast Shares Holiday Traditions",
+  "brand": "Substack",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125184654458126527": {
+  "title": "Genspark Film on Choosing How to Use AI",
+  "brand": "Genspark",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2125227941466628205": {
+  "title": "Insta360 Slopes Stats Integration Promo Card",
+  "brand": "Insta360",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125059919468765195": {
+  "title": "Flow 2 Pro Gimbal Skating Transition Showcase",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125249111771217925": {
+  "title": "ZoomMate Thanksgiving Catch-Up Lifestyle Ad",
+  "brand": "Zoom",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125302933382394236": {
+  "title": "Insta360 X5 Bridge Bike POV Stunt Showcase",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125299794876977180": {
+  "title": "The Biggest Problem With Fable, On Camera",
+  "brand": "PostHog",
+  "category": "talking-head",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125259208454971759": {
+  "title": "Ableton Live 13 Contextual Browsing Walkthrough",
+  "brand": "Ableton",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2125284037094789449": {
+  "title": "Peloton Turkey Burn Live Schedule Graphic",
+  "brand": "Peloton",
+  "category": "motion",
+  "industry": "hardware",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125598982684426745": {
+  "title": "Dirt Bike POV Passes Horses on Grassland",
+  "brand": "GoPro",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125304865794458069": {
+  "title": "Music Producer Tries Splice Create",
+  "brand": "Splice",
+  "category": "talking-head",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125605646049357992": {
+  "title": "Zoom and SharkNinja Customer Support Story",
+  "brand": "Zoom",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125438061245009933": {
+  "title": "Insta360 Luna Ultra Fall Walk POV",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2125632986565542326": {
+  "title": "Peloton Instructor Introduces Run Analysis",
+  "brand": "Peloton",
+  "category": "talking-head",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123432040523506005": {
+  "title": "Derek McCracken Career Story, Chapter Eight",
+  "brand": "Zoom",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123429086269944180": {
+  "title": "Satellite Map Callouts Pin Photo Locations",
+  "brand": "Insta360",
+  "category": "motion",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123855706243960860": {
+  "title": "Retell AI Times Square Billboard Campaign",
+  "brand": "Retell AI",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125214350684086494": {
+  "title": "Vidu Q4 Crispy Squishy Model Preview",
+  "brand": "Vidu AI",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2125060386844012624": {
+  "title": "Three Splice Create Features Walkthrough",
+  "brand": "Splice",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2125294188250231112": {
+  "title": "Hume Audio Models Fine-Tuning Coming Soon",
+  "brand": "Hume AI",
+  "category": "teasers",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2123475750804185571": {
+  "title": "Glean Office Worker Talks About AI Context",
+  "brand": "Glean",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2123400913788522556": {
+  "title": "Vidu Q4 Floral Teapot Model Preview",
+  "brand": "Vidu AI",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124651307814531554": {
+  "title": "AI-Designed Pixel Art Engine Showcase",
+  "brand": "ronova",
+  "category": "interactive-3d",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2124804983073714669": {
+  "title": "Conference Interview on Connected Systems",
+  "brand": "Pitch",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2124850495210549374": {
+  "title": "Plain Custom Dashboards Feature Title Card",
+  "brand": "Plain",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type",
+   "ui-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2125268920080748714": {
+  "title": "Creator Tip on Removing Backgrounds Without Duplicating Tracks",
+  "brand": "Tella",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125621099971195054": {
+  "title": "Untitled Film With No Caption",
+  "brand": "",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2125618009813250438": {
+  "title": "Vidu Black Friday Gift Box Teaser",
+  "brand": "Vidu",
+  "category": "teasers",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2125647344431767683": {
+  "title": "Genspark Holiday Giveaway Announcement With Mascot",
+  "brand": "Genspark",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125681068212670497": {
+  "title": "Replit Enterprise Agents Pitch Filmed at an Event",
+  "brand": "Replit",
+  "category": "film-music",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2125711308909613214": {
+  "title": "Hands-On With the GitHub Universe Badge",
+  "brand": "GitHub",
+  "category": "product-demos",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2125668137018470771": {
+  "title": "Man Turns Into a Video Game Character in Miami",
+  "brand": "Luma",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2126381037374845439": {
+  "title": "Suno Visual Style Cards With Pixel Art Example",
+  "brand": "Suno",
+  "category": "explainers",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2126351829038436595": {
+  "title": "Musician Tells a Journal-to-Streams Story",
+  "brand": "Suno",
+  "category": "talking-head",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127459703118807414": {
+  "title": "Solana Executive Talks About Connecting Everyone",
+  "brand": "Solana",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127416183762915336": {
+  "title": "Comic Pitch Booth Clip From Breakpoint",
+  "brand": "Jason",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127465490108854591": {
+  "title": "Uniswap Developer Docs Hooks Walkthrough",
+  "brand": "Uniswap",
+  "category": "product-demos",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127475326393737237": {
+  "title": "Privy Wallet Address Form on a Gradient",
+  "brand": "Privy",
+  "category": "product-demos",
+  "industry": "fintech",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2127421195960111430": {
+  "title": "Raccoon Holds Sign for Zoom Notes",
+  "brand": "Zoom",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127481094471917848": {
+  "title": "Solana Stories MoneyGram Cinematic Bridge Opener",
+  "brand": "Solana",
+  "category": "film-music",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127514577877536865": {
+  "title": "Phantom Position Health Buffer on iPhone",
+  "brand": "Phantom",
+  "category": "product-demos",
+  "industry": "crypto",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "2127442726597910606": {
+  "title": "Stacked Tweets Say People Do Not Want Agents",
+  "brand": "simeonGriggs",
+  "category": "motion",
+  "industry": "",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127462395039678596": {
+  "title": "Creating Custom Visuals on Suno Walkthrough",
+  "brand": "Suno",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127420788877971705": {
+  "title": "Framer Cyber Monday Rotating 3D Cube Ad",
+  "brand": "Framer",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127372740172877962": {
+  "title": "Speaker Asks How to Hold Each Other Well",
+  "brand": "n8n",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127594647845519640": {
+  "title": "Powder Ski Run Shot on Insta360 X5",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127764968434978917": {
+  "title": "Creator Vlog From Positano Made in Luma",
+  "brand": "Luma",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127425246353412408": {
+  "title": "Airtable Advent Calendar Teaser for Product Updates",
+  "brand": "Airtable",
+  "category": "teasers",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2127462916630986842": {
+  "title": "Sparky Plush Mascot Holiday Subscription Promo",
+  "brand": "Genspark",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127492874652815521": {
+  "title": "Genspark Holiday Discount Ad With Mascot",
+  "brand": "Genspark",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127825232496931300": {
+  "title": "Airtable Advent Calendar Day One Card",
+  "brand": "Airtable",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2127786027482046913": {
+  "title": "Mobbin Link Preview Shown in iMessage",
+  "brand": "Mobbin",
+  "category": "product-demos",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127825229099483607": {
+  "title": "Jaxson Dart Progress Coach Episode One",
+  "brand": "Chime",
+  "category": "talking-head",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127627648734282128": {
+  "title": "Buying a Ticket in the Dice App",
+  "brand": "Dice",
+  "category": "product-demos",
+  "industry": "app",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127704274167832641": {
+  "title": "Insta360 InstaFrame 2.0 Follow-Cam Feature Launch",
+  "brand": "Insta360",
+  "category": "launch",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2127866092672737383": {
+  "title": "Tesla Model Y Wet and Dry Frunk",
+  "brand": "Tesla",
+  "category": "launch",
+  "industry": "cars",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2127927227677561010": {
+  "title": "Discord Twelve Days Animated Holiday Doorway",
+  "brand": "Discord",
+  "category": "motion",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128036457629585413": {
+  "title": "Solana Breakpoint Street Question Vox Pop",
+  "brand": "Solana",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128231300062666810": {
+  "title": "Two Ghosts Animated Trading Fee Promo",
+  "brand": "Phantom",
+  "category": "motion",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128156065653301512": {
+  "title": "Uniswap Explore Page Screen Walkthrough",
+  "brand": "Uniswap",
+  "category": "product-demos",
+  "industry": "crypto",
+  "styles": [
+   "ui-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2128134223907446861": {
+  "title": "Spotify Wrapped Question Teaser",
+  "brand": "Spotify",
+  "category": "teasers",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2127864890043891857": {
+  "title": "Plaid Knitted Date Card Teaser",
+  "brand": "Plaid",
+  "category": "teasers",
+  "industry": "fintech",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127897446579855502": {
+  "title": "Substack Live Interview Clip With Captions",
+  "brand": "Substack",
+  "category": "talking-head",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2127945857505059268": {
+  "title": "Insta360 Perfect Heist Film Tie-In",
+  "brand": "Insta360",
+  "category": "film-music",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128081037427134676": {
+  "title": "Prisma Postgres Database Now Lasts 72 Hours",
+  "brand": "Prisma Postgres",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2128096844186354069": {
+  "title": "Insta360 X6 New Style Teaser Logo Card",
+  "brand": "Insta360",
+  "category": "teasers",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [
+   "logo-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2127982420406444391": {
+  "title": "Genspark Office Tree Decorating Skit",
+  "brand": "Genspark",
+  "category": "film-music",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128140380629500217": {
+  "title": "Phone Scan Turns Home Into Interactive 3D",
+  "brand": "Insta360",
+  "category": "product-demos",
+  "industry": "hardware",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128174963479789668": {
+  "title": "Qwen3 TTS Reads One Line Three Ways",
+  "brand": "Together AI",
+  "category": "explainers",
+  "industry": "developer-tools",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2128191459606024192": {
+  "title": "Airtable Advent Calendar Day Two Card",
+  "brand": "Airtable",
+  "category": "motion",
+  "industry": "saas",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2128145286224642235": {
+  "title": "Suno Santa Sleigh Holiday Remix Promo",
+  "brand": "Suno",
+  "category": "film-music",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "1631001866564927488": {
+  "title": "Glass AI 2.0 Clinical Plan Demo",
+  "brand": "Glass AI",
+  "category": "product-demos",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1791121677155221833": {
+  "title": "Blacktop Hoops VR Basketball Game Release",
+  "brand": "Blacktop Hoops",
+  "category": "launch",
+  "industry": "",
+  "styles": [
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2069088709526561183": {
+  "title": "Primitive Day One Launch Week Opener",
+  "brand": "Primitive",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2069450659632480741": {
+  "title": "Primitive Launch Week Day 2: Agent Wallets",
+  "brand": "Primitive",
+  "category": "launch",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2128217643777724867": {
+  "title": "CatchBack Icy Pack Winter Product Launch",
+  "brand": "CatchBack",
+  "category": "launch",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2088369680776040896": {
+  "title": "Mochi TV Anime Microdrama Launch Teaser",
+  "brand": "Mochi",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2093196146353291374": {
+  "title": "Mochi Lab Launch: Make Your Own Anime",
+  "brand": "Mochi Lab",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2118748660054077522": {
+  "title": "Result On-Device iPhone Agent Launch Reveal",
+  "brand": "Result",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2124639215258407042": {
+  "title": "Vexo Voice Command Turns a Chart Into Pie",
+  "brand": "Vexo",
+  "category": "product-demos",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "data-visualization"
+  ],
+  "confidence": "high"
+ },
+ "2128288042985398491": {
+  "title": "Liquid Energy Solar Container at Demo Day",
+  "brand": "Liquid Energy",
+  "category": "launch",
+  "industry": "yc",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128613249595699212": {
+  "title": "Nous Research Hermes Agent OpenShell Plugin Launch",
+  "brand": "Nous Research",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "medium"
+ },
+ "2129006886284562750": {
+  "title": "Founder Stands on Stacked Aluminum Sheets",
+  "brand": "Zane Hengsperger",
+  "category": "talking-head",
+  "industry": "",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128949291255538125": {
+  "title": "Discord Shop Holiday Window Surprise Teaser",
+  "brand": "Discord",
+  "category": "teasers",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2128526968685822443": {
+  "title": "Suno Holiday Jingle Bells Playlist Launch",
+  "brand": "Suno",
+  "category": "launch",
+  "industry": "app",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2128516863818875178": {
+  "title": "Things Wins Mac App of the Year",
+  "brand": "Things",
+  "category": "launch",
+  "industry": "app",
+  "styles": [
+   "app-store",
+   "3d-animation"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2128912093068067122": {
+  "title": "Solana Brand Motion Chain at WSOP",
+  "brand": "Solana",
+  "category": "motion",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "low"
+ },
+ "2128966394305708259": {
+  "title": "GitHub Command Palette Rebuild Announcement",
+  "brand": "GitHub",
+  "category": "launch",
+  "industry": "developer-tools",
+  "styles": [
+   "animated-explainers"
+  ],
+  "tags": [
+   "product-reveal"
+  ],
+  "confidence": "high"
+ },
+ "2129167085221941455": {
+  "title": "Creator Explains Solana Post-Quantum Move",
+  "brand": "Olesia",
+  "category": "talking-head",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2129346029007036826": {
+  "title": "Solana Stage Set Up at WSOP",
+  "brand": "Solana",
+  "category": "teasers",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2129307201546404219": {
+  "title": "Phantom Trade Share-to-X Feature Walkthrough",
+  "brand": "Phantom",
+  "category": "product-demos",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "1829648755802718677": {
+  "title": "VideoGen Launch Teaser: Need a Video?",
+  "brand": "VideoGen",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "medium"
+ },
+ "2057502060174557569": {
+  "title": "Unifold Connect-an-Exchange Deposit Walkthrough",
+  "brand": "Unifold",
+  "category": "product-demos",
+  "industry": "crypto",
+  "styles": [],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2110411478709019091": {
+  "title": "Capitol AI Kinetic Type Spot on Board Numbers",
+  "brand": "Capitol AI",
+  "category": "launch",
+  "industry": "saas",
+  "styles": [
+   "kinetic-type"
+  ],
+  "tags": [],
+  "confidence": "high"
+ },
+ "2112982315626385588": {
+  "title": "Luel Multi-Speaker Separation Before and After",
+  "brand": "Luel",
+  "category": "product-demos",
+  "industry": "saas",
+  "styles": [],
+  "tags": [
+   "before-after"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,20 @@
+# secrets
+.env
+.claude/
+# generated / other projects / third-party code (never published)
+node_modules/
+build/
+output/
+refs-clone/
+scene/
+scripts/
+story.json
+package.json
+package-lock.json
+videos/
+# thumbnail copies stay local: the site loads images from X / YouTube / Apple
+refs-launch-page*-thumbnails/
+refs-other-thumbnails/
+.DS_Store
+__pycache__/
+*.part

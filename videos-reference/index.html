@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos Reference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="index.html"><i></i>Videos Reference</a>
+    <nav><a href="index.html">Archive</a><a href="analysis.html">Analysis</a><a href="discussion.html">Discussion</a><a href="#" id="nav-random">Random film</a></nav>
+  </header>
+
+  <section>
+    <div class="head"><h1>Video examples</h1><span class="cnt" id="total"></span></div>
+    <div class="sub" id="sub"></div>
+
+    <label class="search">
+      <svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>
+      <input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="Search a title or a brand">
+      <span class="ask" title="Comes with the analysis step">✦ Ask AI</span>
+    </label>
+
+    <div class="bar">
+      <div class="pill-group" id="sources"></div>
+      <div class="pill-group">
+        <button class="pill" id="browse-btn" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h14M6 10h8M8.5 15h3"/></svg>Browse</button>
+        <button class="pill" id="unconf" aria-pressed="false">Unconfirmed links <span class="n" id="unconf-n"></span></button>
+        <button class="icon-btn" id="v-grid" aria-pressed="true" aria-label="Grid view"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="5.5" height="5.5" rx="1.5"/><rect x="11.5" y="3" width="5.5" height="5.5" rx="1.5"/><rect x="3" y="11.5" width="5.5" height="5.5" rx="1.5"/><rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1.5"/></svg></button>
+        <button class="icon-btn" id="v-list" aria-pressed="false" aria-label="List view"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
+      </div>
+    </div>
+
+    <div class="browse" id="browse-panel" hidden>
+      <div class="bcols" id="browse"></div>
+      <div class="bbrands"><h4>Brands</h4><div class="chips chips-wrap" id="brands"></div></div>
+    </div>
+
+    <div class="result">
+      <p><b id="shown"></b> <span id="shown-label">videos</span></p>
+      <div class="tags" id="active"></div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <nav class="pager" id="pager" aria-label="Pages"></nav>
+  </section>
+
+  <footer><span>Videos Reference · local archive</span><span id="foot"></span></footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+const F = window.FILMS || [];
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = (n) => n.toLocaleString("en-US");
+// thumbnails: the source's own image first (X / YouTube / Apple), then our local copy, then nothing
+const TH = (f) => f.thumb || f.thumb_local || "";
+const thumbImg = (f, extra = "") => TH(f) ? `<img src="${esc(TH(f))}" data-alt="${f.thumb && f.thumb_local ? esc(f.thumb_local) : ""}" alt="" ${extra} referrerpolicy="no-referrer" onerror="thumbFail(this)">` : "";
+window.thumbFail = (img) => { const a = img.dataset.alt; if (a) { img.dataset.alt = ""; img.src = a; } else img.style.visibility = "hidden"; };
+
+const params = new URLSearchParams(location.search);
+const G = window.GROUPS || [];
+const KINDS = [["category", "Categories"], ["industry", "By industry"], ["style", "By style"], ["tag", "Launch tags"], ["shape", "Shape"]];
+const state = { cat: params.get("category") || "", industry: params.get("industry") || "", style: params.get("style") || "", tag: params.get("tag") || "", shape: params.get("shape") || "", q: params.get("q") || "", source: params.get("source") || "All", brand: params.get("brand") || "", unconf: params.get("unconf") === "1", view: localStorage.getItem("vr-view") || "grid", page: Math.max(1, parseInt(params.get("p")) || 1) };
+const PER = 24;
+
+// header counts
+$("#total").textContent = fmt(F.length) + " films";
+const bySrc = F.reduce((m, f) => (m[f.source] = (m[f.source] || 0) + 1, m), {});
+$("#sub").innerHTML = Object.entries(bySrc).sort((a, b) => b[1] - a[1]).map(([s, n]) => `<span>${esc(s)} videos<b>${fmt(n)}</b></span>`).join("");
+const nLaunch = F.filter((f) => f.launch).length;
+$("#foot").textContent = `${fmt(F.length)} films · ${fmt(nLaunch)} launch films + ${fmt(F.length - nLaunch)} others`;
+
+// source pills
+const sources = ["All", ...Object.keys(bySrc).sort((a, b) => bySrc[b] - bySrc[a])];
+$("#sources").innerHTML = sources.map((s) => `<button class="pill" data-s="${esc(s)}">${esc(s)}${s !== "All" ? ` <span class="n">${fmt(bySrc[s])}</span>` : ""}</button>`).join("");
+$("#sources").onclick = (e) => { const b = e.target.closest("[data-s]"); if (b) { state.source = b.dataset.s; reset(); } };
+
+// brand chips: brands with the most films, each with one of its thumbnails
+const brands = {};
+for (const f of F) if (f.brand) (brands[f.brand] ||= []).push(f);
+const topBrands = Object.entries(brands).filter(([, l]) => l.length > 1).sort((a, b) => b[1].length - a[1].length).slice(0, 24);
+$("#brands").innerHTML = `<button class="chip plain" data-b="">All brands</button>` + topBrands.map(([b, l]) => `<button class="chip" data-b="${esc(b)}">${thumbImg(l[0], 'loading="lazy"')}${esc(b)}</button>`).join("");
+$("#brands").onclick = (e) => { const b = e.target.closest("[data-b]"); if (b) { state.brand = b.dataset.b; reset(); } };
+
+// browse panel (categories / industry / style / tags), one choice per column
+const kindKey = { category: "cat", industry: "industry", style: "style", tag: "tag", shape: "shape" };
+const gLabel = Object.fromEntries(G.map((g) => [g.key, g.label]));
+// films with no group of a kind yet: reachable as "No … yet" (key "none")
+const keysOf = (kind) => new Set(G.filter((g) => g.kind === kind).map((g) => g.key));
+const catKeys = keysOf("category"), indKeys = keysOf("industry");
+const noCategory = (f) => !(f.groups || []).some((k) => catKeys.has(k));
+const noIndustry = (f) => !(f.groups || []).some((k) => indKeys.has(k));
+const inGroup = (f, key, none) => key === "none" ? none(f) : (f.groups || []).includes(key);
+// shape: launch pages are landscape; other films get it from X / YouTube (blank = not known)
+const SHAPES = [["16x9", "Landscape"], ["9x16", "Vertical"], ["1x1", "Square"], ["unknown", "Not known yet"]];
+const shapeOf = (f) => f.aspect || "unknown";
+const noneLabel = { cat: "No category yet", industry: "No industry yet" };
+Object.assign(gLabel, Object.fromEntries(SHAPES));
+$("#browse").innerHTML = KINDS.map(([kind, title]) => {
+  const list = kind === "shape"
+    ? SHAPES.map(([key, label]) => ({ key, label, count: F.filter((f) => shapeOf(f) === key).length })).filter((g) => g.count)
+    : G.filter((g) => g.kind === kind && g.count > 0).sort((a, b) => b.count - a.count);
+  if (kind === "category") list.push({ key: "none", label: "No category yet", count: F.filter(noCategory).length });
+  if (kind === "industry") list.push({ key: "none", label: "No industry yet", count: F.filter(noIndustry).length });
+  if (!list.length) return "";
+  return `<div class="bcol"><h4>${title}</h4>${list.map((g) => `<button class="brow" data-kind="${kind}" data-g="${esc(g.key)}"><span>${esc(g.label)}</span><span class="n">${fmt(g.count)}</span></button>`).join("")}</div>`;
+}).join("") || `<p class="hint">No groups yet: run tools/scrape_taxonomy.py, then tools/build_site.py.</p>`;
+$("#browse").onclick = (e) => { const b = e.target.closest("[data-g]"); if (!b) return; const k = kindKey[b.dataset.kind]; state[k] = state[k] === b.dataset.g ? "" : b.dataset.g; reset(); };
+$("#browse-btn").onclick = () => { const p = $("#browse-panel"), open = p.hidden; p.hidden = !open; $("#browse-btn").setAttribute("aria-expanded", open); };
+
+$("#unconf-n").textContent = fmt(F.filter((f) => !f.verified).length);
+$("#unconf").onclick = () => { state.unconf = !state.unconf; reset(); };
+$("#q").value = state.q;
+let t; $("#q").oninput = (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); reset(); }, 120); };
+$("#v-grid").onclick = () => { state.view = "grid"; render(); };
+$("#v-list").onclick = () => { state.view = "list"; render(); };
+$("#pager").onclick = (e) => { const a = e.target.closest("[data-p]"); if (!a) return; e.preventDefault(); state.page = +a.dataset.p; sync(); render(); $("#total").scrollIntoView({ behavior: "smooth" }); };
+$("#nav-random").onclick = (e) => { e.preventDefault(); if (F.length) location.href = "video.html?id=" + encodeURIComponent(F[Math.floor(Math.random() * F.length)].id); };
+document.addEventListener("keydown", (e) => { if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); } });
+
+function filtered() {
+  const q = state.q.toLowerCase();
+  return F.filter((f) =>
+    (state.source === "All" || f.source === state.source) &&
+    (!state.cat || inGroup(f, state.cat, noCategory)) &&
+    (!state.industry || inGroup(f, state.industry, noIndustry)) &&
+    (!state.shape || shapeOf(f) === state.shape) &&
+    (!state.style || (f.groups || []).includes(state.style)) &&
+    (!state.tag || (f.groups || []).includes(state.tag)) &&
+    (!state.brand || f.brand === state.brand) &&
+    (!state.unconf || !f.verified) &&
+    (!q || (f.title + " " + f.brand + " " + f.ref).toLowerCase().includes(q)));
+}
+
+function card(f) {
+  return `<a class="card" href="video.html?id=${encodeURIComponent(f.id)}">
+    <div class="thumb${f.aspect === "9x16" || f.aspect === "1x1" ? " tall" : ""}">${TH(f) ? thumbImg(f, 'loading="lazy"') : `<span class="nothumb">${esc(f.source)}</span>`}
+      <span class="src">${esc(f.source)}${f.verified ? "" : " · unconfirmed"}</span>
+      ${f.duration ? `<span class="dur">${esc(f.duration)}</span>` : ""}</div>
+    <div><p class="meta-id">${[f.ref, f.brand].filter(Boolean).map(esc).join(" · ")}</p><h3>${esc(f.title)}</h3></div>
+  </a>`;
+}
+
+function pagerHTML(cur, total) {
+  const nums = new Set([1, total, cur - 1, cur, cur + 1, cur - 2, cur + 2].filter((n) => n >= 1 && n <= total));
+  const sorted = [...nums].sort((a, b) => a - b);
+  let out = `<a href="#" class="edge${cur === 1 ? " off" : ""}" data-p="${cur - 1}" aria-label="Previous page">←<span class="lbl"> Prev</span></a>`, last = 0;
+  for (const n of sorted) {
+    if (n - last > 1) out += `<span class="gap">…</span>`;
+    out += `<a href="#" data-p="${n}"${n === cur ? ' aria-current="page"' : ""}>${n}</a>`;
+    last = n;
+  }
+  return out + `<a href="#" class="edge${cur === total ? " off" : ""}" data-p="${cur + 1}" aria-label="Next page"><span class="lbl">Next </span>→</a>`;
+}
+function reset() { state.page = 1; sync(); render(); }
+function sync() {
+  const p = new URLSearchParams();
+  if (state.q) p.set("q", state.q);
+  if (state.source !== "All") p.set("source", state.source);
+  if (state.brand) p.set("brand", state.brand);
+  if (state.unconf) p.set("unconf", "1");
+  if (state.cat) p.set("category", state.cat);
+  if (state.industry) p.set("industry", state.industry);
+  if (state.style) p.set("style", state.style);
+  if (state.tag) p.set("tag", state.tag);
+  if (state.shape) p.set("shape", state.shape);
+  if (state.page > 1) p.set("p", state.page);
+  history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
+}
+
+function render() {
+  localStorage.setItem("vr-view", state.view);
+  document.querySelectorAll("#sources .pill").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === state.source));
+  document.querySelectorAll("#browse .brow").forEach((b) => b.setAttribute("aria-pressed", state[kindKey[b.dataset.kind]] === b.dataset.g));
+  document.querySelectorAll("#brands .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.b === state.brand));
+  $("#unconf").setAttribute("aria-pressed", state.unconf);
+  $("#v-grid").setAttribute("aria-pressed", state.view === "grid");
+  $("#v-list").setAttribute("aria-pressed", state.view === "list");
+  const list = filtered();
+  $("#shown").textContent = fmt(list.length);
+  $("#shown-label").textContent = (state.source === "All" ? "" : state.source + " ") + "videos";
+  const tags = [];
+  if (state.source !== "All") tags.push(["source", state.source]);
+  for (const k of ["cat", "industry", "style", "tag", "shape"]) if (state[k]) tags.push([k, (state[k] === "none" && noneLabel[k]) || gLabel[state[k]] || state[k]]);
+  if (state.brand) tags.push(["brand", state.brand]);
+  if (state.unconf) tags.push(["unconf", "Unconfirmed links"]);
+  if (state.q) tags.push(["q", "“" + state.q + "”"]);
+  $("#active").innerHTML = tags.map(([k, v]) => `<button class="tag" data-k="${k}">${esc(v)} ×</button>`).join("") + (tags.length ? `<button class="tag" data-k="all">Clear</button>` : "");
+  const grid = $("#grid");
+  grid.className = "grid" + (state.view === "list" ? " list" : "");
+  const pages = Math.max(1, Math.ceil(list.length / PER));
+  state.page = Math.min(state.page, pages);
+  grid.innerHTML = list.slice((state.page - 1) * PER, state.page * PER).map(card).join("") || `<p class="empty">No films match. Try another search.</p>`;
+  $("#pager").innerHTML = pages > 1 ? pagerHTML(state.page, pages) : "";
+}
+$("#active").onclick = (e) => {
+  const k = e.target.closest("[data-k]")?.dataset.k; if (!k) return;
+  if (k === "source" || k === "all") state.source = "All";
+  for (const g of ["cat", "industry", "style", "tag", "shape"]) if (k === g || k === "all") state[g] = "";
+  if (k === "brand" || k === "all") state.brand = "";
+  if (k === "unconf" || k === "all") state.unconf = false;
+  if (k === "q" || k === "all") { state.q = ""; $("#q").value = ""; }
+  reset();
+};
+render();
+</script>
+</body>
+</html>

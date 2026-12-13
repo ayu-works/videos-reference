@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos Reference</title>
+<link rel="preconnect" href="https://video.twimg.com" crossorigin>
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="preconnect" href="https://apptrailers.itunes.apple.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="index.html"><i></i>Videos Reference</a>
+    <nav><a href="index.html">Archive</a><a href="analysis.html">Analysis</a><a href="discussion.html">Discussion</a><a href="#" id="nav-random">Random film</a></nav>
+  </header>
+  <main id="main"></main>
+  <footer><span>Videos Reference · local archive</span><span>Analysis runs locally with Claude Sonnet</span></footer>
+</div>
+
+<script src="data.js"></script>
+<script src="media.js" onerror="window.MEDIA={}"></script>
+<script>
+const F = window.FILMS || [];
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// thumbnails: the source's own image first (X / YouTube / Apple), then our local copy, then nothing
+const TH = (f) => f.thumb || f.thumb_local || "";
+const thumbImg = (f, extra = "") => TH(f) ? `<img src="${esc(TH(f))}" data-alt="${f.thumb && f.thumb_local ? esc(f.thumb_local) : ""}" alt="" ${extra} referrerpolicy="no-referrer" onerror="thumbFail(this)">` : "";
+window.thumbFail = (img) => { const a = img.dataset.alt; if (a) { img.dataset.alt = ""; img.src = a; } else img.style.visibility = "hidden"; };
+const id = new URLSearchParams(location.search).get("id");
+const f = F.find((x) => x.id === id) || F[0];
+document.getElementById("nav-random").onclick = (e) => { e.preventDefault(); location.href = "video.html?id=" + encodeURIComponent(F[Math.floor(Math.random() * F.length)].id); };
+
+const pending = (what) => `<div class="pending">${what} · comes with the analysis step</div>`;
+const ghost = (label, lines = 3) => `<div class="ghost"><div class="ph"><span>${label}</span></div><div class="bars">${Array.from({ length: lines }, (_, i) => `<i style="width:${90 - i * 18}%"></i>`).join("")}</div></div>`;
+const PLATES = ["The format in one breath", "Format card", "The hook, frame by frame", "Structure (beat sheet)", "Shot grammar", "Visual style guide", "Voice and delivery", "Sound design", "Packaging", "Script template", "Production plan", "Prompts", "Edit recipe", "QA checklist", "Make it yours"];
+
+const MEDIA = window.MEDIA || {};
+const ytId = (x) => x.source === "YouTube" ? x.id.replace(/^yt-/, "") : "";
+function playerHTML(x) {
+  const src = MEDIA[x.id];
+  if (src && /\.m3u8($|\?)/.test(src)) return `<video id="hls" controls playsinline preload="auto" poster="${esc(TH(x))}" data-src="${esc(src)}"></video>`;
+  if (src) return `<video controls playsinline preload="auto" poster="${esc(TH(x))}" src="${esc(src)}"></video>`;
+  const label = x.source === "App Store" ? "Open on the App Store" : "Play";
+  return `${thumbImg(x)}
+    <button class="play" id="play" aria-label="${label}"><span></span></button>
+    <span class="badge"><b>${esc(x.source)}</b>${x.duration ? `<b>${esc(x.duration)}</b>` : ""}</span>
+    <p class="player-note" id="player-note"></p>`;
+}
+function startPlayer(x) {
+  const el = document.getElementById("player"), yt = ytId(x);
+  const frame = (src, extra = "") => `<iframe src="${src}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" ${extra}></iframe>`;
+  if (yt && location.protocol === "file:") {
+    document.getElementById("player-note").innerHTML = `YouTube only plays here on the local server: <a href="http://127.0.0.1:8765/videos-reference/video.html?id=${encodeURIComponent(x.id)}">open it there</a>`;
+  } else if (yt) {
+    el.innerHTML = frame(`https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt)}?autoplay=1&rel=0`);
+  } else if (x.source === "TikTok") {
+    el.classList.add("embed");
+    el.innerHTML = frame(`https://www.tiktok.com/embed/v2/${encodeURIComponent(x.id.replace(/^tt-/, ""))}`);
+  } else {
+    window.open(x.url, "_blank", "noopener");
+  }
+}
+
+// App Store previews are HLS streams: Safari plays them natively, Chrome needs hls.js.
+function attachHls() {
+  const v = document.getElementById("hls");
+  if (!v) return;
+  const src = v.dataset.src;
+  const native = () => { v.src = src; };
+  const go = () => {
+    if (!window.Hls || !Hls.isSupported()) return native();
+    const h = new Hls({ startLevel: 0, capLevelToPlayerSize: true, maxBufferLength: 10 });
+    h.loadSource(src); h.attachMedia(v);
+  };
+  if (window.Hls) return go();
+  const sc = document.createElement("script");
+  sc.src = "https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js";
+  sc.onload = go;
+  sc.onerror = native;
+  document.head.appendChild(sc);
+}
+
+function card(x) {
+  return `<a class="card" href="video.html?id=${encodeURIComponent(x.id)}">
+    <div class="thumb${x.aspect === "9x16" || x.aspect === "1x1" ? " tall" : ""}">${TH(x) ? thumbImg(x, 'loading="lazy"') : `<span class="nothumb">${esc(x.source)}</span>`}${x.duration ? `<span class="dur">${esc(x.duration)}</span>` : ""}</div>
+    <div><p class="meta-id">${[x.ref, x.brand].filter(Boolean).map(esc).join(" · ")}</p><h3>${esc(x.title)}</h3></div></a>`;
+}
+
+if (!f) {
+  document.getElementById("main").innerHTML = `<p class="empty">No films yet. Run tools/build_site.py.</p>`;
+} else {
+  document.title = f.title + " · Videos Reference";
+  const statusText = f.verified ? `<span class="ok">Confirmed</span>` : `<span class="warn">${esc(f.status || "Unconfirmed")}</span>`;
+  // films like this: same brand first, then neighbours from the same archive page
+  // films like this: most shared groups first (category/industry/style/tags), then same brand
+  const mine = new Set(f.groups || []);
+  const score = (x) => (x.groups || []).filter((g) => mine.has(g)).length * 2 + (x.brand && x.brand === f.brand ? 1 : 0);
+  const like = F.filter((x) => x.id !== f.id).map((x) => [score(x), x]).filter(([n]) => n > 0).sort((a, b) => b[0] - a[0]).slice(0, 6).map(([, x]) => x);
+  const G = Object.fromEntries((window.GROUPS || []).map((g) => [g.key, g]));
+
+  document.getElementById("main").innerHTML = `
+  <div class="crumbs"><a href="index.html">Archive</a>/<a href="index.html?source=${encodeURIComponent(f.source)}">${esc(f.source)} videos</a>/<span class="mono">${esc(f.ref || f.id)}</span></div>
+
+  <div class="hero">
+    <div>
+      <h1${f.title.length > 60 ? ' class="long"' : ""}>${esc(f.title)}</h1>
+      <p class="lede">${f.launch ? (f.brand ? `A launch film for ${esc(f.brand)}` : "A launch film") : (f.brand ? `A film by ${esc(f.brand)}` : "A film")}${f.aspect === "9x16" ? " (vertical)" : f.aspect === "1x1" ? " (square)" : ""}${f.duration ? `, ${esc(f.duration)} long` : ""}, posted on ${esc(f.source)}. A written summary comes with the analysis step.</p>
+      ${f.labelled_by ? `<p class="hint labelled">Title and groups labelled by Haiku from the thumbnail and caption (${esc(f.label_confidence || "?")} confidence), not by refs.video. Original caption: “${esc(f.caption)}”</p>` : ""}
+      ${(f.groups || []).length ? `<div class="gtags">${f.groups.map((k) => G[k] ? `<a class="gtag" href="index.html?${({ category: "category", industry: "industry", style: "style", tag: "tag", shape: "shape" })[G[k].kind]}=${encodeURIComponent(k)}"><small>${G[k].kind}</small>${esc(G[k].label)}</a>` : "").join("")}</div>` : ""}
+      <div class="player${f.aspect === "9x16" ? " tall" : f.aspect === "1x1" ? " square" : ""}" id="player">${playerHTML(f)}</div>
+      <div class="cutmap">
+        <div class="row"><span>Cut map · shots and timecodes</span><span>${esc(f.duration || "—")}</span></div>
+        <div class="track">not measured yet</div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="byline"><span class="av">${esc((f.brand || "?").charAt(0).toUpperCase())}</span><div>For <b>${esc(f.brand || "Unknown brand")}</b><small>${esc(f.source)} · ${f.verified ? "source confirmed" : "source not confirmed"}</small></div></div>
+      <div class="actions">
+        <a class="btn solid" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">Watch on ${esc(f.source)} ↗</a>
+        <button class="btn" id="copy">Copy link</button>
+        ${TH(f) ? `<a class="btn" href="${esc(TH(f))}" target="_blank" rel="noopener noreferrer">Thumbnail</a>` : ""}
+      </div>
+      <div class="panel">
+        <div class="ph"><span>Measured</span><span>${esc(f.ref)}</span></div>
+        <div class="stats">
+          <div><small>Duration</small><b>${esc(f.duration || "—")}</b></div>
+          <div><small>Shots</small><b class="na">—</b></div>
+          <div><small>Avg shot</small><b class="na">—</b></div>
+          <div><small>Cuts / min</small><b class="na">—</b></div>
+        </div>
+        <dl class="kv">
+          <dt>Source</dt><dd>${esc(f.source)}</dd>
+          <dt>Link</dt><dd><a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.url.replace(/^https?:\/\//, ""))}</a></dd>
+          <dt>Status</dt><dd>${statusText}</dd>
+          <dt>Archive</dt><dd>${f.launch ? `Launch page ${f.page}, #${f.n}` : f.in_lists ? "Other refs.video category" : "Only in refs.video sitemap (vertical list is blocked)"}</dd>
+          <dt>Voice</dt><dd class="na">—</dd>
+          <dt>Music</dt><dd class="na">—</dd>
+        </dl>
+      </div>
+    </aside>
+  </div>
+
+  <section class="section"><div><h2>Why it works</h2></div><div>${pending("A short read of what makes this film land")}</div></section>
+
+  <section class="section"><div><h2>Look and sound</h2><p class="hint">Read from the frames and the soundtrack.</p></div>
+    <div class="ghost-grid">${ghost("Palette")}${ghost("Sound")}${ghost("Motion and type", 4)}${ghost("Likely made with", 4)}</div></section>
+
+  <section class="section"><div><h2>Hook sheet</h2><p class="hint">The first 3 seconds, every quarter second.</p></div>
+    <div><div class="ghost-grid four">${Array.from({ length: 12 }, (_, i) => `<div class="ghost frame"><span>${(i * 0.25).toFixed(2)}s</span></div>`).join("")}</div></div></section>
+
+  <section class="section"><div><h2>Blueprint</h2><p class="hint">15 plates for remaking a film like this.</p></div>
+    <div class="plates">${PLATES.map((p, i) => `<div><b>${String(i + 1).padStart(2, "0")}</b>${p}</div>`).join("")}</div></section>
+
+  <div class="like-head"><h2>Films like this</h2><a class="btn" href="index.html${f.brand ? "?brand=" + encodeURIComponent(f.brand) : ""}">${f.brand && like.some((x) => x.brand === f.brand) ? "More from " + esc(f.brand) : "All films"}</a></div>
+  <div class="grid small">${like.map(card).join("")}</div>`;
+
+  document.getElementById("play")?.addEventListener("click", () => startPlayer(f));
+  attachHls();
+  document.getElementById("copy").onclick = async (e) => {
+    try { await navigator.clipboard.writeText(f.url); e.target.textContent = "Copied"; } catch { e.target.textContent = f.url; }
+    setTimeout(() => (e.target.textContent = "Copy link"), 1500);
+  };
+}
+</script>
+</body>
+</html>
